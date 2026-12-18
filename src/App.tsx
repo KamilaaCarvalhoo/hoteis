@@ -31,15 +31,13 @@ function App() {
   }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/hoteis">
       <Routes>
-        {/* Experiência 3D em tela independente, sem Header */}
         <Route
           path="/virtual-room"
           element={<VirtualRoom />}
         />
 
-        {/* Páginas institucionais do ELARA */}
         <Route
           path="*"
           element={

@@ -7,19 +7,94 @@ import {
   useGLTF,
   Environment,
   OrbitControls,
+  Html,
 } from '@react-three/drei'
 
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib'
 import * as THREE from 'three'
 
 // ==========================================
+// CAMINHOS COMPATÍVEIS COM GITHUB PAGES
+// ==========================================
+
+const BASE_URL = import.meta.env.BASE_URL
+
+const MODEL_URL = `${BASE_URL}models/classic-room-optimized.glb`
+
+// ==========================================
+// CARREGAMENTO
+// ==========================================
+
+function LoadingScreen() {
+  return (
+    <Html center>
+      <div
+        style={{
+          width: '220px',
+          textAlign: 'center',
+          color: '#e9dfcf',
+          fontFamily: 'sans-serif',
+        }}
+      >
+        <div
+          style={{
+            fontFamily: 'serif',
+            fontSize: '38px',
+            letterSpacing: '8px',
+            marginBottom: '18px',
+          }}
+        >
+          ELARA
+        </div>
+
+        <div
+          style={{
+            width: '100%',
+            height: '2px',
+            background: 'rgba(233,223,207,0.2)',
+            overflow: 'hidden',
+          }}
+        >
+          <div
+            style={{
+              width: '45%',
+              height: '100%',
+              background: '#c49a69',
+              animation: 'elara-loading 1.5s infinite ease-in-out',
+            }}
+          />
+        </div>
+
+        <p
+          style={{
+            fontSize: '9px',
+            letterSpacing: '3px',
+            marginTop: '15px',
+            opacity: 0.75,
+          }}
+        >
+          PREPARING YOUR EXPERIENCE
+        </p>
+
+        <style>
+          {`
+            @keyframes elara-loading {
+              0% { transform: translateX(-100%); }
+              100% { transform: translateX(230%); }
+            }
+          `}
+        </style>
+      </div>
+    </Html>
+  )
+}
+
+// ==========================================
 // MODELO 3D DO QUARTO
 // ==========================================
 
 function RoomModel() {
-  const { scene } = useGLTF(
-    '/models/classic-room-optimized.glb'
-  )
+  const { scene } = useGLTF(MODEL_URL)
 
   const model = useMemo(() => {
     // Preserva o modelo original
@@ -29,8 +104,14 @@ function RoomModel() {
 
     // Calcula dimensões
     const box = new THREE.Box3().setFromObject(clone)
-    const size = box.getSize(new THREE.Vector3())
-    const center = box.getCenter(new THREE.Vector3())
+
+    const size = box.getSize(
+      new THREE.Vector3()
+    )
+
+    const center = box.getCenter(
+      new THREE.Vector3()
+    )
 
     console.log('ELARA — MODELO 3D CARREGADO')
 
@@ -187,17 +268,13 @@ export default function VirtualRoom() {
           powerPreference: 'high-performance',
         }}
         onCreated={({ gl, scene }) => {
-          // Fundo mais escuro
           gl.setClearColor('#817565')
 
-          // Exposição mais controlada
           gl.toneMapping = THREE.ACESFilmicToneMapping
           gl.toneMappingExposure = 0.9
 
-          // Fundo da cena
           scene.background = new THREE.Color('#817565')
 
-          // Controle da iluminação ambiente
           scene.environmentIntensity = 0.65
         }}
       >
@@ -209,9 +286,7 @@ export default function VirtualRoom() {
         />
 
         {/* ILUMINAÇÃO AMBIENTE */}
-        <ambientLight
-          intensity={0.65}
-        />
+        <ambientLight intensity={0.65} />
 
         {/* LUZ HEMISFÉRICA */}
         <hemisphereLight
@@ -236,7 +311,7 @@ export default function VirtualRoom() {
         />
 
         {/* MODELO E AMBIENTE */}
-        <Suspense fallback={null}>
+        <Suspense fallback={<LoadingScreen />}>
 
           <RoomModel />
 
@@ -430,6 +505,4 @@ export default function VirtualRoom() {
 // PRÉ-CARREGAMENTO
 // ==========================================
 
-useGLTF.preload(
-  '/models/classic-room-optimized.glb'
-)
+useGLTF.preload(MODEL_URL)
