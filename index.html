@@ -4,8 +4,6 @@
   <head>
     <meta charset="UTF-8" />
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
@@ -21,8 +19,47 @@
       content="Discover ELARA Mediterranean Hotel & Resort. Experience refined accommodation, Mediterranean gastronomy and immersive luxury."
     />
 
-    <!-- Google Fonts: ELARA typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <meta
+      name="author"
+      content="ELARA Hotel & Resort"
+    />
+
+    <!-- GitHub Pages SPA fallback -->
+    <script>
+      (function (location) {
+        if (location.search[1] === '/') {
+          const decoded = location.search
+            .slice(1)
+            .split('&')
+            .map(function (segment) {
+              return segment.replace(/~and~/g, '&')
+            })
+            .join('?')
+
+          window.history.replaceState(
+            null,
+            '',
+            location.pathname.slice(0, -1) +
+              decoded +
+              location.hash
+          )
+        }
+      })(window.location)
+    </script>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="%BASE_URL%favicon.svg"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+
     <link
       rel="preconnect"
       href="https://fonts.gstatic.com"
@@ -34,12 +71,17 @@
       rel="stylesheet"
     />
 
+    <!-- Page title -->
     <title>ELARA | Mediterranean Hotel & Resort</title>
   </head>
 
   <body>
     <div id="root"></div>
 
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- React application -->
+    <script
+      type="module"
+      src="/src/main.tsx"
+    ></script>
   </body>
 </html>
