@@ -1,0 +1,596 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   ELARA — VIRTUAL EXPERIENCE
+   Mediterranean Luxury
+========================================== */
+
+:root {
+  --vr-cream: #f5efe4;
+  --vr-champagne: #d9c29b;
+  --vr-gold: #c6a879;
+  --vr-brown: #75634f;
+  --vr-dark: #292820;
+  --vr-background: #817565;
+  --vr-glass: rgba(48, 40, 32, 0.42);
+  --vr-border: rgba(230, 211, 181, 0.35);
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+html {
+  background: var(--vr-background);
+}
+
+body {
+  overflow-x: hidden;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.virtual-room {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 620px;
+  overflow: hidden;
+  background: var(--vr-background);
+  color: var(--vr-cream);
+  font-family: 'Manrope', sans-serif;
+}
+
+.virtual-room canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+  touch-action: none;
+}
+
+/* ==========================================
+   CINEMATIC OVERLAY
+========================================== */
+
+.virtual-room-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(37, 31, 25, 0.42) 0%,
+      rgba(49, 40, 31, 0.10) 32%,
+      rgba(37, 31, 25, 0.12) 65%,
+      rgba(29, 25, 21, 0.52) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(38, 31, 25, 0.25) 0%,
+      rgba(38, 31, 25, 0.06) 48%,
+      rgba(38, 31, 25, 0.16) 100%
+    );
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.virtual-room-heading {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 34px 5.5%;
+  pointer-events: none;
+}
+
+.virtual-room-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 45px;
+}
+
+.brand-monogram {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+
+  border: 1px solid rgba(255, 248, 235, 0.75);
+  border-radius: 50%;
+
+  color: #fff8eb;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-style: italic;
+}
+
+.brand-divider {
+  width: 25px;
+  height: 1px;
+  background: rgba(255, 248, 235, 0.65);
+}
+
+.brand-label {
+  color: #fff9ef;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+}
+
+.virtual-room-title {
+  max-width: 550px;
+}
+
+.virtual-eyebrow {
+  color: #f1dfc1;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+}
+
+.virtual-room-title h1 {
+  margin: 13px 0 10px;
+
+  color: #fffaf1;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 400;
+  line-height: 0.98;
+
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.24);
+}
+
+.virtual-room-title h1 em {
+  font-weight: 400;
+}
+
+.virtual-room-title p {
+  margin: 0;
+
+  color: rgba(255, 250, 241, 0.94);
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================
+   INFORMATION PANEL
+========================================== */
+
+.virtual-room-info {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 5.5%;
+
+  width: 245px;
+  padding: 25px;
+
+  transform: translateY(-20%);
+
+  border: 1px solid var(--vr-border);
+  border-radius: 2px;
+
+  background: rgba(48, 40, 32, 0.42);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 18px 55px rgba(35, 28, 22, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  color: #fffaf0;
+  pointer-events: none;
+}
+
+.info-label {
+  color: #e5cfaa;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+
+.virtual-room-info h2 {
+  margin: 18px 0;
+
+  color: #fff8ed;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.virtual-room-info h2 em {
+  color: #e7d1ad;
+  font-weight: 400;
+}
+
+.info-line {
+  width: 45px;
+  height: 1px;
+  margin: 19px 0;
+
+  background: var(--vr-gold);
+}
+
+.virtual-room-info p {
+  margin: 0;
+
+  color: rgba(255, 250, 241, 0.88);
+  font-size: 10px;
+  font-weight: 300;
+  line-height: 2;
+}
+
+.info-caption {
+  display: block;
+  margin-top: 25px;
+
+  color: #d9c29b;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.17em;
+}
+
+/* ==========================================
+   EXPLORATION CONTROLS
+========================================== */
+
+.virtual-room-controls {
+  position: absolute;
+  z-index: 4;
+  right: 5%;
+  bottom: 105px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  padding: 14px 11px;
+
+  border: 1px solid rgba(230, 211, 181, 0.42);
+  border-radius: 40px;
+
+  background: rgba(48, 40, 32, 0.48);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 12px 35px rgba(29, 24, 19, 0.16);
+}
+
+.controls-label {
+  margin-bottom: 5px;
+
+  color: #e8d5b7;
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.virtual-room-controls button {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+
+  border: 1px solid rgba(230, 211, 181, 0.38);
+  border-radius: 50%;
+
+  background: rgba(255, 248, 235, 0.07);
+  color: #fffaf0;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 21px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.virtual-room-controls button:hover {
+  border-color: #e7d1ad;
+  background: #e7d1ad;
+  color: #403328;
+  transform: scale(1.07);
+}
+
+.virtual-room-controls button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.controls-divider {
+  width: 20px;
+  height: 1px;
+  margin: 3px 0;
+
+  background: rgba(230, 211, 181, 0.45);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.virtual-room-footer {
+  position: absolute;
+  z-index: 3;
+  right: 5.5%;
+  bottom: 0;
+  left: 5.5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 66px;
+
+  border-top: 1px solid rgba(230, 211, 181, 0.35);
+
+  color: #fff8ed;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+
+  pointer-events: none;
+}
+
+.footer-brand {
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  letter-spacing: 0.22em;
+}
+
+.footer-separator {
+  margin: 0 12px;
+  color: var(--vr-champagne);
+}
+
+.footer-instruction {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: rgba(255, 248, 237, 0.92);
+}
+
+.mouse-icon {
+  font-size: 17px;
+}
+
+.footer-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--vr-champagne);
+}
+
+/* ==========================================
+   FULLSCREEN
+========================================== */
+
+.virtual-room:fullscreen {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background: var(--vr-background);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .virtual-room-heading {
+    padding: 28px 4%;
+  }
+
+  .virtual-room-info {
+    left: 4%;
+    width: 205px;
+    padding: 19px;
+  }
+
+  .virtual-room-controls {
+    right: 4%;
+  }
+
+  .virtual-room-footer {
+    right: 4%;
+    left: 4%;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+  .virtual-room {
+    min-height: 560px;
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  .virtual-room-heading {
+    padding: 23px 22px;
+  }
+
+  .virtual-room-brand {
+    margin-bottom: 32px;
+  }
+
+  .brand-monogram {
+    width: 30px;
+    height: 30px;
+  }
+
+  .brand-label {
+    font-size: 8px;
+    letter-spacing: 0.25em;
+  }
+
+  .virtual-room-title h1 {
+    font-size: clamp(40px, 11vw, 55px);
+  }
+
+  .virtual-room-title p {
+    max-width: 260px;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .virtual-room-info {
+    top: auto;
+    bottom: 112px;
+    left: 20px;
+
+    width: min(205px, 58%);
+    padding: 15px;
+
+    transform: none;
+  }
+
+  .virtual-room-info h2 {
+    margin: 13px 0;
+    font-size: 25px;
+  }
+
+  .virtual-room-info p {
+    font-size: 9px;
+    line-height: 1.8;
+  }
+
+  .info-line {
+    margin: 13px 0;
+  }
+
+  .info-caption {
+    margin-top: 14px;
+    font-size: 7px;
+  }
+
+  .virtual-room-controls {
+    right: 20px;
+    bottom: 125px;
+
+    gap: 7px;
+    padding: 10px 8px;
+  }
+
+  .virtual-room-controls button {
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+  }
+
+  .virtual-room-footer {
+    right: 20px;
+    left: 20px;
+
+    min-height: 62px;
+
+    font-size: 7px;
+    letter-spacing: 0.1em;
+  }
+
+  .footer-brand {
+    font-size: 15px;
+  }
+
+  .footer-instruction {
+    gap: 6px;
+    font-size: 6px;
+    letter-spacing: 0.08em;
+  }
+
+  .footer-separator {
+    margin: 0 6px;
+  }
+
+  .mouse-icon,
+  .footer-dot {
+    display: none;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+  .virtual-room-heading {
+    padding-inline: 17px;
+  }
+
+  .virtual-room-title h1 {
+    font-size: 39px;
+  }
+
+  .virtual-room-info {
+    left: 15px;
+    width: 56%;
+    padding: 12px;
+  }
+
+  .virtual-room-controls {
+    right: 15px;
+  }
+
+  .virtual-room-footer {
+    right: 15px;
+    left: 15px;
+  }
+
+  .footer-instruction {
+    font-size: 5px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .virtual-room-controls button {
+    transition: none;
+  }
+}

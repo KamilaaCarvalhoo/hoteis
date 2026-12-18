@@ -1,0 +1,5380 @@
+
+.site-header {
+  height: 100px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-ivory);
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 38px;
+  letter-spacing: 7px;
+  line-height: 1;
+}
+
+.brand-subtitle {
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.main-navigation a {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease;
+}
+
+.main-navigation a:hover,
+.text-link:hover {
+  color: var(--color-champagne);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.language-selector select {
+  border: none;
+  background: transparent;
+  color: var(--color-charcoal);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.header-booking {
+  border-bottom: 1px solid var(--color-charcoal);
+  padding-bottom: 6px;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+.header-booking span,
+.hero-link span,
+.text-link span,
+.closing-button span {
+  margin-left: 12px;
+}
+
+.mobile-menu-button {
+  display: none;
+}
+
+.hero {
+  height: min(760px, 78vw);
+  min-height: 540px;
+  position: relative;
+  color: white;
+  overflow: hidden;
+  background: #55534c;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 19, 17, 0.55),
+      rgba(15, 19, 17, 0.12) 70%
+    ),
+    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90');
+  background-size: cover;
+  background-position: center;
+  animation: heroReveal 1.2s ease both;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 160px 12% 100px;
+  max-width: 1050px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  line-height: 1.7;
+}
+
+.hero h1,
+.intro-heading h2,
+.experience-content h2,
+.closing-section h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(50px, 6.2vw, 90px);
+  line-height: 0.98;
+  margin: 28px 0;
+}
+
+.hero h1 em,
+.intro-heading h2 em,
+.experience-content h2 em,
+.closing-section h2 em {
+  font-weight: 400;
+}
+
+.hero-content p {
+  max-width: 400px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 32px;
+}
+
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid currentColor;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.booking-section {
+  padding: 0 8%;
+  position: relative;
+  z-index: 2;
+  margin-top: -1px;
+}
+
+.booking-bar {
+  background: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr 1.2fr;
+  align-items: center;
+  box-shadow: 0 12px 40px rgba(35, 33, 28, 0.06);
+}
+
+.booking-field {
+  padding: 22px 26px;
+  border-right: 1px solid #eae6df;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.booking-field label {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #77736c;
+}
+
+.booking-field input,
+.booking-field select {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: var(--color-charcoal);
+  background: transparent;
+  font-size: 12px;
+}
+
+.booking-submit {
+  height: 100%;
+  min-height: 82px;
+  background: var(--color-charcoal);
+  color: white;
+  border: none;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  transition: background 0.2s ease;
+}
+
+.booking-submit:hover {
+  background: #454740;
+}
+
+.booking-submit span {
+  margin-left: 14px;
+}
+
+.intro-section {
+  padding: 140px 12%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: end;
+}
+
+.intro-heading h2 {
+  font-size: clamp(48px, 5.5vw, 74px);
+  margin-bottom: 0;
+}
+
+.intro-text p {
+  font-size: 14px;
+  line-height: 2;
+  color: #6d6a63;
+  margin-bottom: 30px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid currentColor;
+  transition: color 0.2s ease;
+}
+
+.rooms-section {
+  padding: 100px 8%;
+  background: #ece7de;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-family: var(--font-display);
+  font-size: 58px;
+  font-weight: 400;
+  margin: 12px 0 0;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.room-image-link {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.5;
+  background: #d8c9b5;
+}
+
+/* ELARA — booking bar clean and elegant */
+.med-booking-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr auto;
+  align-items: center;
+  gap: 22px;
+  padding: 30px 32px;
+}
+
+.med-booking-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 12px;
+}
+
+.med-booking-field label {
+  color: #514438;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+/* Language selector */
+.language-dropdown {
+  position: relative;
+  z-index: 1002;
+}
+
+.language-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 150px;
+  padding: 12px 16px;
+  border: 1px solid rgba(95, 77, 61, 0.18);
+  border-radius: 999px;
+  background: #f8f5ef;
+  color: #342d27;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.language-trigger:hover {
+  background: #fff;
+  border-color: rgba(95, 77, 61, 0.4);
+}
+
+.language-trigger-flag {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.language-trigger-name {
+  white-space: nowrap;
+}
+
+.language-trigger-arrow {
+  margin-left: auto;
+  color: #9b684d;
+  font-size: 16px;
+}
+
+.language-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  cursor: default;
+}
+
+.language-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 2;
+  width: 260px;
+  padding: 14px;
+  border: 1px solid rgba(95, 77, 61, 0.12);
+  border-radius: 18px;
+  background: #fbf8f2;
+  box-shadow: 0 18px 55px rgba(45, 35, 26, 0.18);
+  animation: language-menu-appear 0.2s ease both;
+}
+
+.language-menu-heading {
+  display: block;
+  padding: 8px 12px 12px;
+  color: #9b684d;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #3c342d;
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Seletor de idiomas — versão compacta */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.language-selector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.language-selector {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.language-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 14px;
+  border: 1px solid rgba(57, 46, 35, 0.18);
+  border-radius: 999px;
+  background: #f7f2e9;
+  color: #30291f;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.language-chevron {
+  margin-left: 3px;
+  font-size: 15px;
+}
+
+.language-menu {
+  position: absolute;
+  z-index: 1000;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 220px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid rgba(57, 46, 35, 0.12);
+  border-radius: 16px;
+  background: #fbf8f2;
+  box-shadow: 0 16px 40px rgba(38, 29, 20, 0.18);
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #30291f;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.language-option:hover,
+.language-option.is-selected {
+  background: #eee5d8;
+}
+
+.language-flag {
+  font-size: 18px;
+}
+
+.language-name {
+  flex: 1;
+}
+
+.language-code {
+  color: #8a7b6a;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.site-header {
+  position: relative;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  min-height: 100px;
+  padding: 20px clamp(24px, 6vw, 90px);
+  background: #f7f3eb;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #25231f;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-name {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  line-height: 1;
+}
+
+.brand-subtitle {
+  margin-top: 8px;
+  font-size: 8px;
+  letter-spacing: 0.32em;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 2.4vw, 36px);
+  min-width: 0;
+}
+
+.main-navigation a {
+  color: #292721;
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 180ms ease;
+}
+
+.main-navigation a:hover {
+  color: #a96745;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+.language-selector {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.language-trigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid #d8d0c3;
+  border-radius: 999px;
+  background: transparent;
+  color: #292721;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.language-trigger:hover {
+  background: #eee7dc;
+}
+
+.language-chevron {
+  margin-left: 3px;
+  color: #8b7967;
+  font-size: 15px;
+}
+
+.language-selector select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.language-selector select option {
+  color: #292721;
+  background: #fff;
+  font-size: 14px;
+}
+
+.header-booking {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 20px;
+  background: #a96745;
+  color: #fffaf4;
+  font-size: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 180ms ease;
+}
+
+.header-booking:hover {
+  background: #895239;
+}
+
+.mobile-menu-button {
+  display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .site-header {
+    gap: 20px;
+    padding-inline: 28px;
+  }
+
+  .main-navigation {
+    gap: 16px;
+  }
+
+  .main-navigation a {
+    font-size: 11px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-booking {
+    padding-inline: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+  .site-header {
+    grid-template-columns: 1fr auto;
+    min-height: 82px;
+    padding: 18px 22px;
+  }
+
+  .brand-name {
+    font-size: 28px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #d8d0c3;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .mobile-menu-button span {
+    display: block;
+    width: 18px;
+    height: 1px;
+    margin-inline: auto;
+    background: #292721;
+  }
+
+  .main-navigation {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px;
+    background: #f7f3eb;
+    border-top: 1px solid #e5ddd1;
+  }
+
+  .main-navigation.is-open {
+    display: flex;
+  }
+
+  .main-navigation a {
+    padding: 14px 0;
+    border-bottom: 1px solid #e5ddd1;
+    font-size: 13px;
+  }
+
+  .header-actions {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .language-trigger {
+    min-height: 38px;
+    padding-inline: 12px;
+  }
+
+  .header-booking {
+    min-height: 38px;
+  }
+}
+
+@media (max-width: 760px) {
+  .language-menu {
+    right: 0;
+    width: 210px;
+  }
+}
+
+.language-selector select {
+  display: block;
+  width: auto;
+  min-width: 125px;
+  max-width: 180px;
+  padding: 11px 34px 11px 14px;
+  border: 1px solid rgba(55, 45, 35, 0.22);
+  border-radius: 999px;
+  background: #f7f2e9;
+  color: #30291f;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  appearance: auto;
+}
+
+.language-selector select:focus {
+  outline: 2px solid rgba(166, 103, 69, 0.35);
+  outline-offset: 3px;
+}
+
+/* Impede que o seletor empurre ou cubra a navegação */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 1;
+  justify-content: center;
+}
+
+@media (max-width: 1050px) {
+  .site-header {
+    gap: 16px;
+  }
+
+  .main-navigation {
+    gap: 16px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .main-navigation {
+    order: 3;
+    width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+}
+
+.language-option:hover {
+  background: #eee6da;
+}
+
+.language-option.is-selected {
+  background: #e9dfd1;
+  color: #85563e;
+}
+
+.language-option-flag {
+  width: 25px;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.language-option-name {
+  flex: 1;
+}
+
+.language-option-check {
+  color: #9b684d;
+  font-size: 14px;
+}
+
+@keyframes language-menu-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .language-trigger {
+    min-width: 0;
+    padding: 10px 12px;
+  }
+
+  .language-trigger-name {
+    display: none;
+  }
+
+  .language-menu {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    width: min(290px, calc(100vw - 36px));
+    max-height: 80vh;
+    overflow-y: auto;
+    transform: translate(-50%, -50%);
+  }
+
+  @keyframes language-menu-appear {
+    from {
+      opacity: 0;
+      transform: translate(-50%, calc(-50% + 8px));
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
+
+
+.elara-language-switcher {
+  position: absolute;
+  z-index: 30;
+  top: 24px;
+  right: 5%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: min(650px, 90%);
+  padding: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 40px;
+  background: rgba(35, 31, 27, 0.55);
+  backdrop-filter: blur(14px);
+}
+
+.elara-language-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11px;
+  transition: all 0.25s ease;
+}
+
+.elara-language-option:hover,
+.elara-language-option.is-active {
+  border-color: rgba(221, 193, 141, 0.5);
+  background: #f5eee3;
+  color: #49382d;
+}
+
+.elara-language-flag {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.elara-language-name {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .elara-language-switcher {
+    top: 14px;
+    right: 14px;
+    left: 14px;
+    justify-content: center;
+    max-width: none;
+    border-radius: 18px;
+  }
+
+  .elara-language-option {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .elara-language-name {
+    display: none;
+  }
+}
+
+
+.med-booking-field input[type="date"],
+.med-booking-field select {
+  width: 100%;
+  min-width: 0;
+  height: 54px;
+  box-sizing: border-box;
+  padding: 0 15px;
+  border: 1px solid #d9cfc2;
+  border-radius: 2px;
+  background: #fffefa;
+  color: #3f372f;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.med-booking-field input[type="date"]:focus,
+.med-booking-field select:focus {
+  border-color: #a96849;
+  outline: 1px solid #a96849;
+  outline-offset: 2px;
+}
+
+.elara-language-switcher {
+  position: absolute;
+  z-index: 20;
+  top: 24px;
+  right: 5%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(35, 31, 27, 0.38);
+  backdrop-filter: blur(12px);
+}
+
+.elara-language-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.elara-language-option:hover,
+.elara-language-option.is-active {
+  background: #f5eee3;
+  color: #49382d;
+}
+
+.elara-language-flag {
+  font-size: 17px;
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .elara-language-switcher {
+    top: 14px;
+    right: 14px;
+    gap: 2px;
+    padding: 5px;
+  }
+
+  .elara-language-option {
+    gap: 4px;
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+}
+
+.med-booking-submit {
+  min-height: 54px;
+  align-self: end;
+  padding-inline: 24px;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .med-booking-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 24px;
+  }
+
+  .med-booking-submit {
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .med-booking-bar {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+}
+
+.room-image-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.room-image-link:hover img {
+  transform: scale(1.04);
+}
+
+.room-number {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.room-card-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.room-card h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.room-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #77736c;
+  margin: 0;
+}
+
+/* ELARA — refined booking form */
+.med-booking-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(170px, 0.8fr) auto;
+  align-items: end;
+  gap: 22px;
+}
+
+.med-booking-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 10px;
+}
+
+.med-booking-field label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+  color: #453a30;
+  text-align: left;
+}
+
+.booking-field-title {
+  color: #453a30;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.4;
+}
+
+.booking-field-subtitle {
+  color: #8b7b6b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.med-booking-field input[type="date"],
+.med-booking-field select {
+  width: 100%;
+  min-width: 0;
+  height: 52px;
+  box-sizing: border-box;
+  padding: 0 13px;
+  border: 1px solid #d8cbbd;
+  border-radius: 0;
+  background: #fffdf9;
+  color: #3f352c;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.med-booking-field input[type="date"]:focus,
+.med-booking-field select:focus {
+  border-color: #a96849;
+  outline: 2px solid rgba(169, 104, 73, 0.16);
+  outline-offset: 2px;
+}
+
+.med-booking-submit {
+  min-height: 52px;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .med-booking-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .med-booking-submit {
+    width: 100%;
+  }
+}
+
+
+
+@media (max-width: 560px) {
+  .med-booking-bar {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Rótulos mais visíveis para Check-in e Check-out */
+.med-booking-field label {
+  color: #4b4035;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* Campos de data com maior destaque */
+.med-booking-field input[type="date"] {
+  height: 52px;
+  padding: 0 14px;
+  border: 1px solid #b9a58f;
+  background: #fff;
+  color: #3d352d;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Destaque ao clicar no campo */
+.med-booking-field input[type="date"]:focus {
+  border-color: #a96849;
+  outline: 2px solid rgba(169, 104, 73, 0.18);
+  outline-offset: 1px;
+}
+
+/* Espaço entre o rótulo e o campo */
+.med-booking-field {
+  gap: 12px;
+}
+
+.room-size {
+  font-size: 11px;
+  white-space: nowrap;
+  color: #77736c;
+  padding-top: 7px;
+}
+
+.experience-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 620px;
+}
+
+.experience-image {
+  background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1400&q=85');
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+}
+
+.experience-content {
+  padding: 100px 12%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.experience-content h2 {
+  font-size: clamp(48px, 5vw, 72px);
+}
+
+.experience-content p {
+  font-size: 14px;
+  line-height: 2;
+  color: #6d6a63;
+  max-width: 390px;
+  margin-bottom: 30px;
+}
+
+.closing-section {
+  padding: 130px 20px;
+  text-align: center;
+  background: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.closing-section h2 {
+  font-size: clamp(48px, 6vw, 78px);
+  margin: 28px 0 40px;
+}
+
+.closing-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 17px 28px;
+  border: 1px solid rgba(245, 241, 233, 0.6);
+  font-size: 11px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+
+.accommodation-page {
+  background: var(--color-ivory);
+}
+
+.accommodation-hero {
+  min-height: 580px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  background: #4a4943;
+}
+
+.accommodation-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(15, 19, 17, 0.55),
+      rgba(15, 19, 17, 0.12)
+    ),
+    url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=2200&q=90');
+  background-size: cover;
+  background-position: center;
+}
+
+.accommodation-hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 100px 12%;
+  max-width: 1000px;
+}
+
+/* ELARA — luxury intro */
+.elara-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: #f8f2e8;
+  background: #292820;
+  animation: elara-intro-exit 1s ease forwards;
+  animation-delay: 2.2s;
+}
+
+.elara-intro-backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(25, 27, 23, 0.28) 0%,
+      rgba(25, 27, 23, 0.42) 45%,
+      rgba(25, 27, 23, 0.68) 100%
+    ),
+    url("/images/elara-mediterranean-hero.jpg") center / cover no-repeat;
+  transform: scale(1.08);
+  animation: elara-intro-image 4.2s cubic-bezier(0.2, 0.65, 0.3, 1) forwards;
+}
+
+.elara-intro-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  text-align: center;
+  animation: elara-intro-content 1.4s ease both;
+}
+
+.elara-intro-welcome {
+  display: block;
+  margin-bottom: 18px;
+  color: #ddc18d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  animation: elara-intro-content 1.4s ease both;
+}
+
+.elara-intro-kicker {
+  margin-bottom: 30px;
+  color: rgba(248, 242, 232, 0.78);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+}
+
+.elara-intro-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.elara-intro-monogram {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border: 1px solid rgba(220, 190, 137, 0.8);
+  border-radius: 50%;
+  color: #ddc18d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.elara-intro-wordmark h2 {
+  margin: 0;
+  color: #fffaf1;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  line-height: 1;
+  text-indent: 0.24em;
+}
+
+.elara-intro-rule {
+  position: relative;
+  width: 120px;
+  height: 1px;
+  margin: 34px 0 22px;
+  overflow: hidden;
+  background: rgba(220, 190, 137, 0.28);
+}
+
+.elara-intro-rule span {
+  position: absolute;
+  inset: 0;
+  background: #ddc18d;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: elara-intro-rule 1.1s ease 0.45s forwards;
+}
+
+.elara-intro-content p {
+  margin: 0;
+  color: rgba(248, 242, 232, 0.84);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
+.elara-intro-location {
+  position: absolute;
+  right: 34px;
+  bottom: 30px;
+  color: rgba(248, 242, 232, 0.66);
+  font-size: 8px;
+  letter-spacing: 0.24em;
+}
+
+@keyframes elara-intro-content {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes elara-intro-image {
+  from {
+    transform: scale(1.08);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes elara-intro-rule {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes elara-intro-exit {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .elara-intro-kicker {
+    font-size: 8px;
+    letter-spacing: 0.22em;
+  }
+
+  .elara-intro-wordmark {
+    gap: 12px;
+  }
+
+  .elara-intro-monogram {
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+  }
+
+  .elara-intro-wordmark h2 {
+    font-size: clamp(34px, 10vw, 52px);
+    letter-spacing: 0.16em;
+  }
+
+  .elara-intro-location {
+    right: 0;
+    bottom: 22px;
+    width: 100%;
+    text-align: center;
+    font-size: 7px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .elara-intro,
+  .elara-intro-backdrop,
+  .elara-intro-content,
+  .elara-intro-rule span {
+    animation-duration: 0.01ms;
+    animation-delay: 0ms;
+  }
+}
+
+.accommodation-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(58px, 7vw, 96px);
+  font-weight: 400;
+  line-height: 0.95;
+  margin: 28px 0;
+}
+
+.accommodation-hero h1 em,
+.accommodation-intro h2 em,
+.accommodation-cta h2 em {
+  font-weight: 400;
+}
+
+.accommodation-hero-content p {
+  max-width: 400px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.accommodation-intro {
+  padding: 120px 12%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 80px;
+}
+
+.accommodation-intro h2 {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 6vw, 76px);
+  line-height: 0.95;
+  font-weight: 400;
+  margin: 24px 0 0;
+}
+
+.accommodation-intro > p {
+  max-width: 470px;
+  font-size: 14px;
+  line-height: 2;
+  color: #6d6a63;
+}
+
+.accommodation-listing {
+  padding: 0 8% 120px;
+}
+
+.accommodation-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #dcd5ca;
+  padding-bottom: 24px;
+  margin-bottom: 40px;
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category-filters button {
+  background: transparent;
+  border: 1px solid #d8cfc2;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 11px;
+  color: #6d6a63;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.category-filters button:hover,
+.category-filters button.active {
+  background: var(--color-charcoal);
+  color: white;
+  border-color: var(--color-charcoal);
+}
+
+.guest-filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.guest-filter span {
+  font-size: 11px;
+  color: #77736c;
+}
+
+.guest-filter select {
+  border: 1px solid #d8cfc2;
+  background: transparent;
+  padding: 12px;
+  font-size: 11px;
+  color: var(--color-charcoal);
+}
+
+.results-count {
+  font-size: 11px;
+  color: #77736c;
+  margin-bottom: 30px;
+}
+
+.accommodation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 60px 30px;
+}
+
+.accommodation-card {
+  min-width: 0;
+}
+
+.accommodation-card-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 5 / 3.5;
+  background: #d8c9b5;
+}
+
+.accommodation-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.accommodation-card-image:hover img {
+  transform: scale(1.04);
+}
+
+.accommodation-card-category {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  padding: 9px 14px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.accommodation-card-content {
+  padding-top: 24px;
+}
+
+.accommodation-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.accommodation-card-heading h3 {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.accommodation-card-heading > span {
+  font-size: 12px;
+  color: #77736c;
+  white-space: nowrap;
+}
+
+.accommodation-card-description {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #77736c;
+  max-width: 450px;
+  margin: 14px 0 20px;
+}
+
+.accommodation-card-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 11px;
+  color: #6d6a63;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0d9cf;
+}
+
+.accommodation-card-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.accommodation-card-amenities span {
+  border: 1px solid #e0d9cf;
+  padding: 8px 10px;
+  font-size: 10px;
+  color: #6d6a63;
+}
+
+.accommodation-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.accommodation-card-footer strong {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 500;
+  margin-left: 8px;
+}
+
+.price-label,
+.price-period {
+  font-size: 11px;
+  color: #77736c;
+}
+
+.room-details-link {
+  font-size: 11px;
+  border-bottom: 1px solid var(--color-charcoal);
+  padding-bottom: 8px;
+  white-space: nowrap;
+}
+
+.room-details-link span {
+  margin-left: 10px;
+}
+
+.no-rooms {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-rooms h3 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.room-detail-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 56px 48px 100px;
+}
+
+.room-detail-heading {
+  margin-bottom: 32px;
+}
+
+.room-back-link {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: #62584d;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.room-detail-heading .eyebrow,
+.room-description .eyebrow,
+.room-amenities .eyebrow,
+.room-floor-section .eyebrow,
+.room-booking-card .eyebrow {
+  color: #8a7965;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.room-detail-heading h1 {
+  margin: 12px 0;
+  color: #26231f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 400;
+}
+
+.room-detail-heading > p:last-child {
+  color: #71685e;
+  font-size: 16px;
+}
+
+.room-gallery {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  grid-template-rows: repeat(2, minmax(180px, 260px));
+  gap: 12px;
+  margin-bottom: 64px;
+  overflow: hidden;
+}
+
+.room-gallery img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  display: block;
+}
+
+.room-gallery .room-gallery-main {
+  grid-row: 1 / 3;
+}
+
+.room-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  align-items: start;
+  gap: 72px;
+}
+
+.room-detail-content {
+  min-width: 0;
+}
+
+.room-description h2,
+.room-amenities h2,
+.room-floor-section h2 {
+  margin: 12px 0 18px;
+  color: #29251f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.room-description > p:last-child {
+  max-width: 680px;
+  color: #71685e;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.room-specifications {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 36px 0 52px;
+  padding: 28px 0;
+  border-top: 1px solid #ded7cc;
+  border-bottom: 1px solid #ded7cc;
+}
+
+.room-specifications div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.room-specifications span {
+  color: #8a7965;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.room-specifications strong {
+  color: #29251f;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.room-amenities {
+  margin-bottom: 56px;
+}
+
+/* HOME — REFINED LUXURY */
+
+.home-page {
+  background: #f6f3ed;
+  color: #24231f;
+}
+
+.hero-refined {
+  min-height: 780px;
+  height: min(92vh, 960px);
+  position: relative;
+  overflow: hidden;
+  background: #272722;
+}
+
+.hero-refined .hero-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(19, 20, 17, 0.66), rgba(19, 20, 17, 0.08)),
+    url('/images/elara-hero.jpg') center 55% / cover no-repeat;
+  transform: scale(1.02);
+  animation: hero-image-enter 1.4s ease-out both;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(17, 18, 15, 0.42) 0%,
+    transparent 38%,
+    rgba(17, 18, 15, 0.12) 100%
+  );
+  pointer-events: none;
+}
+
+.hero-refined .hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  padding-top: clamp(170px, 23vh, 260px);
+  padding-left: clamp(28px, 9vw, 140px);
+  color: #fff;
+  animation: hero-content-enter 1s ease-out both;
+}
+
+.hero-refined .eyebrow,
+.intro-refined .eyebrow,
+.experience-refined .eyebrow,
+.closing-refined .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  font-weight: 500;
+}
+
+.hero-refined h1 {
+  margin: 28px 0 22px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(48px, 6.2vw, 92px);
+  line-height: 0.99;
+  font-weight: 400;
+  letter-spacing: -0.055em;
+}
+
+.hero-refined h1 em,
+.intro-refined h2 em,
+.experience-refined h2 em,
+.closing-refined h2 em {
+  font-weight: 400;
+}
+
+.hero-refined .hero-content p {
+  max-width: 430px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-refined .hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 26px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  transition: gap 0.25s ease, border-color 0.25s ease;
+}
+
+.hero-refined .hero-link:hover {
+  gap: 36px;
+  border-color: #c7ad83;
+}
+
+.hero-refined .hero-bottom {
+  position: absolute;
+  z-index: 1;
+  bottom: 34px;
+  left: clamp(28px, 9vw, 140px);
+  right: clamp(28px, 9vw, 140px);
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+}
+
+/* ELARA — intro de abertura */
+
+.elara-intro {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #f4eee3;
+  color: #343229;
+  animation: elara-intro-exit 0.8s ease 1.8s forwards;
+}
+
+.elara-intro-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: elara-intro-content 1.2s ease both;
+}
+
+.elara-intro-mark {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid rgba(169, 101, 67, 0.55);
+  border-radius: 50%;
+  color: #a96543;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 27px;
+  font-style: italic;
+}
+
+.elara-intro-line {
+  width: 1px;
+  height: 35px;
+  margin: 20px 0;
+  background: #b99a78;
+  transform-origin: top;
+  animation: elara-line-reveal 0.8s ease 0.3s both;
+}
+
+.elara-intro h2 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  padding-left: 0.22em;
+}
+
+.elara-intro p {
+  margin-top: 18px;
+  color: #887967;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-align: center;
+}
+
+@keyframes elara-intro-content {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes elara-line-reveal {
+  from {
+    transform: scaleY(0);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes elara-intro-exit {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elara-intro,
+  .elara-intro-content,
+  .elara-intro-line {
+    animation: none;
+  }
+
+  .elara-intro {
+    display: none;
+  }
+}
+
+.hero-scroll {
+  position: absolute;
+  z-index: 1;
+  right: 38px;
+  bottom: 110px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  writing-mode: vertical-rl;
+}
+
+.scroll-line {
+  display: block;
+  width: 1px;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.booking-refined {
+  position: relative;
+  z-index: 2;
+  padding: 0 clamp(20px, 8vw, 120px);
+  background: #f6f3ed;
+}
+
+/* ELARA — abertura suave integrada à home */
+
+.med-hero {
+  isolation: isolate;
+}
+
+.med-hero-image {
+  transform: scale(1.06);
+  animation: elara-hero-reveal 1.6s cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  will-change: transform;
+}
+
+.med-hero-content {
+  opacity: 0;
+  animation: elara-content-reveal 1s ease-out 0.35s both;
+}
+
+.med-hero-caption {
+  opacity: 0;
+  animation: elara-caption-reveal 0.8s ease-out 0.8s both;
+}
+
+@keyframes elara-hero-reveal {
+  from {
+    transform: scale(1.06);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes elara-content-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes elara-caption-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respeita quem prefere menos animação */
+@media (prefers-reduced-motion: reduce) {
+  .med-hero-image,
+  .med-hero-content,
+  .med-hero-caption {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.booking-refined .booking-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr auto;
+  align-items: center;
+  gap: 24px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 30px 36px;
+  background: #fff;
+  border: 1px solid rgba(52, 48, 40, 0.09);
+  box-shadow: 0 18px 55px rgba(42, 37, 29, 0.07);
+  transform: translateY(-1px);
+}
+
+.booking-refined .booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.booking-refined .booking-field label {
+  color: #8b806f;
+  font-size: 9px;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.booking-refined input,
+.booking-refined select {
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid #ded9cf;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: #292821;
+  font: inherit;
+  font-size: 13px;
+}
+
+.booking-refined input:focus,
+.booking-refined select:focus {
+  border-bottom-color: #9b8059;
+}
+
+.booking-refined .booking-submit {
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid #292821;
+  background: #292821;
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* ELARA — cards de experiências refinados */
+
+.med-experience-grid {
+  gap: 30px;
+}
+
+.med-experience-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 12px 12px 30px;
+  border: 1px solid rgba(174, 135, 91, 0.28);
+  border-radius: 18px;
+  background: linear-gradient(155deg, #fffdf9 0%, #f8f1e7 100%);
+  box-shadow:
+    0 12px 30px rgba(68, 48, 29, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+/* Halo atrás da imagem */
+.med-experience-card::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 35px;
+  left: 8%;
+  width: 84%;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(218, 174, 112, 0.38);
+  filter: blur(38px);
+  opacity: 0.65;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+  pointer-events: none;
+}
+
+/* Foto com moldura */
+.med-experience-image {
+  position: relative;
+  height: 300px;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 247, 231, 0.85);
+  border-radius: 13px;
+  background-position: center;
+  background-size: cover;
+  box-shadow:
+    0 8px 22px rgba(49, 39, 27, 0.13),
+    0 0 0 1px rgba(177, 139, 95, 0.12);
+  transition:
+    transform 0.65s ease,
+    box-shadow 0.45s ease;
+}
+
+/* Reflexo discreto na superfície da foto */
+.med-experience-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.25) 0%,
+    transparent 36%,
+    transparent 72%,
+    rgba(255, 236, 202, 0.12) 100%
+  );
+  pointer-events: none;
+}
+
+/* Texto mais organizado */
+.med-card-number {
+  margin: 25px 12px 11px;
+  color: #a96543;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+}
+
+.med-experience-card h3 {
+  margin: 0 12px 11px;
+  font-size: 29px;
+  letter-spacing: -0.025em;
+}
+
+.med-experience-card p {
+  margin: 0 12px;
+  color: #777064;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.med-card-link {
+  margin: 21px 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(169, 101, 67, 0.45);
+  color: #51483c;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  transition: color 0.25s ease;
+}
+
+/* Efeito ao passar o mouse */
+.med-experience-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(183, 142, 91, 0.65);
+  box-shadow:
+    0 24px 48px rgba(68, 48, 29, 0.13),
+    0 0 28px rgba(205, 160, 102, 0.18);
+}
+
+.med-experience-card:hover::before {
+  opacity: 1;
+  transform: scale(1.12);
+}
+
+.med-experience-card:hover .med-experience-image {
+  transform: scale(1.015);
+  box-shadow:
+    0 14px 30px rgba(49, 39, 27, 0.18),
+    0 0 18px rgba(218, 174, 112, 0.2);
+}
+
+.med-experience-card:hover .med-card-link {
+  color: #a96543;
+}
+
+/* Responsividade */
+@media (max-width: 560px) {
+  .med-experience-grid {
+    gap: 22px;
+  }
+
+  .med-experience-card {
+    padding: 10px 10px 25px;
+    border-radius: 15px;
+  }
+
+  .med-experience-image {
+    height: 260px;
+    border-radius: 11px;
+  }
+
+  .med-experience-card::before {
+    top: 25px;
+    height: 220px;
+    filter: blur(30px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-experience-card,
+  .med-experience-card::before,
+  .med-experience-image,
+  .med-card-link {
+    transition: none;
+  }
+}
+
+.booking-refined .booking-submit:hover {
+  background: #b49a72;
+  border-color: #b49a72;
+}
+
+.booking-refined .booking-submit span {
+  margin-left: 18px;
+}
+
+.intro-refined {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 9%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 150px 40px 145px;
+}
+
+.intro-refined h2,
+.experience-refined h2,
+.closing-refined h2 {
+  margin: 28px 0 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(42px, 5vw, 70px);
+  line-height: 1.04;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.intro-refined .intro-text {
+  align-self: end;
+  max-width: 430px;
+  padding-bottom: 8px;
+}
+
+.intro-number,
+.experience-index {
+  display: block;
+  margin-bottom: 24px;
+  color: #9a8b75;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+}
+
+/* Imagem de apresentação — moldura elegante com halo luminoso */
+
+.med-intro-image {
+  position: relative;
+  isolation: isolate;
+  min-height: 560px;
+  aspect-ratio: 4 / 5;
+  background-position: center;
+  background-size: cover;
+
+  /* Moldura assimétrica, mais orgânica */
+  border-radius: 48% 48% 8px 8px;
+  border: 1px solid rgba(190, 151, 101, 0.55);
+
+  box-shadow:
+    0 18px 45px rgba(76, 53, 30, 0.16),
+    inset 0 0 0 8px rgba(255, 248, 235, 0.12);
+}
+
+/* Luz champagne atrás da foto */
+.med-intro-image::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -30px;
+  border-radius: 50% 50% 14px 14px;
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    rgba(224, 184, 125, 0.48) 0%,
+    rgba(205, 159, 101, 0.24) 38%,
+    rgba(205, 159, 101, 0.08) 60%,
+    transparent 75%
+  );
+  filter: blur(22px);
+  opacity: 0.95;
+  pointer-events: none;
+}
+
+/* Filete luminoso interno */
+.med-intro-image::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(255, 244, 222, 0.58);
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 22px rgba(255, 231, 190, 0.12),
+    0 0 18px rgba(218, 175, 116, 0.18);
+  pointer-events: none;
+}
+
+/* Realce suave ao passar o mouse */
+.med-intro-image {
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease,
+    border-color 0.5s ease;
+}
+
+.med-intro-image:hover {
+  transform: translateY(-5px);
+  border-color: rgba(211, 167, 111, 0.9);
+  box-shadow:
+    0 24px 55px rgba(76, 53, 30, 0.2),
+    0 0 32px rgba(218, 175, 116, 0.24);
+}
+
+@media (max-width: 900px) {
+  .med-intro-image {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 560px) {
+  .med-intro-image {
+    min-height: 360px;
+    aspect-ratio: 4 / 5;
+    border-radius: 46% 46% 6px 6px;
+  }
+
+  .med-intro-image::before {
+    inset: -18px;
+    filter: blur(16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-intro-image {
+    transition: none;
+  }
+}
+
+.intro-refined .intro-text p,
+.experience-refined .experience-content p {
+  color: #6f6a60;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.intro-refined .text-link {
+  display: inline-flex;
+  gap: 20px;
+  margin-top: 22px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #b7a58a;
+  color: #292821;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+.experience-refined {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  min-height: 660px;
+  background: #e9e4da;
+}
+
+.experience-refined .experience-image {
+  min-height: 560px;
+  background: url('/images/elara-experience.jpg') center / cover no-repeat;
+}
+
+.experience-refined .experience-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 90px clamp(35px, 8vw, 120px);
+}
+
+.experience-refined h2 {
+  font-size: clamp(42px, 4.6vw, 66px);
+}
+
+.experience-refined .experience-content p {
+  max-width: 400px;
+  margin-top: 24px;
+}
+
+.experience-refined .hero-link {
+  display: inline-flex;
+  gap: 24px;
+  margin-top: 25px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #a28c6d;
+  color: #292821;
+  text-decoration: none;
+  font-size: 11px;
+  transition: gap 0.25s ease;
+}
+
+.experience-refined .hero-link:hover {
+  gap: 34px;
+}
+
+.experience-refined .experience-index {
+  margin-top: 70px;
+  margin-bottom: 0;
+}
+
+.closing-refined {
+  padding: 140px 24px 150px;
+  text-align: center;
+  background: #292821;
+  color: #f6f3ed;
+}
+
+.closing-refined h2 {
+  margin-top: 25px;
+  font-size: clamp(43px, 5.6vw, 78px);
+}
+
+.closing-refined > p {
+  margin: 24px auto 0;
+  color: rgba(246, 243, 237, 0.68);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.closing-refined .closing-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 34px;
+  padding: 16px 24px;
+  border: 1px solid rgba(246, 243, 237, 0.55);
+  color: #f6f3ed;
+  text-decoration: none;
+  font-size: 11px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.closing-refined .closing-button:hover {
+  background: #f6f3ed;
+  color: #292821;
+}
+
+@keyframes hero-image-enter {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes hero-content-enter {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-refined {
+    min-height: 700px;
+    height: 82vh;
+  }
+
+  .booking-refined .booking-bar {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 26px;
+  }
+
+  .booking-refined .booking-submit {
+    grid-column: 1 / -1;
+  }
+
+  .intro-refined {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 100px 28px;
+  }
+
+  .intro-refined .intro-text {
+    max-width: 580px;
+  }
+
+  .experience-refined {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-refined .experience-image {
+    min-height: 420px;
+  }
+
+  .experience-refined .experience-content {
+    padding: 70px 28px;
+  }
+
+  .experience-refined .experience-index {
+    margin-top: 45px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-refined {
+    min-height: 680px;
+    height: 88vh;
+  }
+
+  .hero-refined .hero-content {
+    padding: 180px 25px 0;
+  }
+
+  .hero-refined h1 {
+    font-size: clamp(43px, 12vw, 60px);
+  }
+
+  .hero-refined .hero-content p {
+    max-width: 330px;
+    font-size: 13px;
+  }
+
+  /* Cards de experiências — acabamento mediterrâneo premium */
+
+.med-experience-grid {
+  gap: 28px;
+}
+
+.med-experience-card {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  padding: 0 0 30px;
+  border: 1px solid rgba(166, 126, 82, 0.2);
+  background: linear-gradient(145deg, #fffdf9, #f5eee3);
+  box-shadow: 0 12px 30px rgba(66, 48, 29, 0.08);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+/* Halo luminoso atrás da foto */
+.med-experience-image {
+  position: relative;
+  z-index: 0;
+  height: 320px;
+  margin: 12px 12px 0;
+  background-position: center;
+  background-size: cover;
+  border-radius: 2px;
+  box-shadow: 0 8px 24px rgba(49, 39, 27, 0.12);
+  transition:
+    transform 0.6s ease,
+    box-shadow 0.4s ease;
+}
+
+.med-experience-image::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -18px;
+  border-radius: 12px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(204, 164, 111, 0.34) 0%,
+    rgba(204, 164, 111, 0.16) 38%,
+    rgba(204, 164, 111, 0) 72%
+  );
+  filter: blur(16px);
+  opacity: 0.75;
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s ease;
+}
+
+/* Reflexo suave sobre a foto */
+.med-experience-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.22),
+    transparent 38%,
+    transparent 70%,
+    rgba(255, 255, 255, 0.08)
+  );
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.med-experience-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(166, 126, 82, 0.48);
+  box-shadow:
+    0 22px 48px rgba(66, 48, 29, 0.13),
+    0 0 24px rgba(204, 164, 111, 0.14);
+}
+
+.med-experience-card:hover .med-experience-image {
+  transform: scale(1.015);
+  box-shadow: 0 14px 32px rgba(49, 39, 27, 0.18);
+}
+
+.med-experience-card:hover .med-experience-image::before {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+/* Tipografia e espaçamento */
+.med-card-number {
+  margin-top: 28px;
+  color: #a96543;
+  letter-spacing: 0.2em;
+}
+
+.med-experience-card h3 {
+  margin-bottom: 12px;
+  font-size: 30px;
+  letter-spacing: -0.025em;
+}
+
+.med-experience-card p {
+  max-width: 280px;
+  line-height: 1.9;
+}
+
+.med-card-link {
+  margin-top: 24px;
+  padding-bottom: 8px;
+  border-bottom-color: rgba(169, 101, 67, 0.55);
+  letter-spacing: 0.04em;
+  transition: color 0.25s ease;
+}
+
+.med-experience-card:hover .med-card-link {
+  color: #a96543;
+}
+
+@media (max-width: 560px) {
+  .med-experience-grid {
+    gap: 22px;
+  }
+
+  .med-experience-image {
+    height: 260px;
+    margin: 10px 10px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-experience-card,
+  .med-experience-image,
+  .med-experience-image::before,
+  .med-card-link {
+    transition: none;
+  }
+}
+
+  .hero-refined .hero-bottom {
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    font-size: 8px;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  .booking-refined {
+    padding: 0 16px;
+  }
+
+  .booking-refined .booking-bar {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 20px;
+  }
+
+  .booking-refined .booking-submit {
+    grid-column: auto;
+  }
+
+  .intro-refined {
+    padding: 80px 24px;
+  }
+
+  .intro-refined h2,
+  .experience-refined h2 {
+    font-size: 43px;
+  }
+
+  .experience-refined .experience-image {
+    min-height: 320px;
+  }
+
+  .experience-refined .experience-content {
+    padding: 60px 24px;
+  }
+
+  .closing-refined {
+    padding: 95px 22px;
+  }
+
+  .closing-refined h2 {
+    font-size: 44px;
+  }
+}
+
+/* ELARA — MEDITERRANEAN HOME */
+
+.mediterranean-home {
+  --med-cream: #f7f3eb;
+  --med-sand: #e9dfd0;
+  --med-terracotta: #a96543;
+  --med-olive: #77745b;
+  --med-ink: #292a24;
+
+  background: var(--med-cream);
+  color: var(--med-ink);
+}
+
+.med-hero {
+  position: relative;
+  min-height: 760px;
+  height: 88vh;
+  overflow: hidden;
+  background: #b9aa91;
+}
+
+.med-hero-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(29, 30, 24, 0.48), rgba(29, 30, 24, 0.02) 80%),
+    url('/images/elara-mediterranean-hero.jpg') center 52% / cover no-repeat;
+  animation: med-image-arrive 1.2s ease-out both;
+}
+
+.med-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  padding: clamp(170px, 22vh, 245px) 0 100px clamp(28px, 9vw, 135px);
+  color: #fff;
+  animation: med-content-arrive 0.9s ease-out both;
+}
+
+
+
+.mediterranean-home .eyebrow {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.med-hero h1,
+.med-intro h2,
+.med-section-heading h2,
+.med-closing h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.med-hero h1 {
+  margin: 27px 0 22px;
+  font-size: clamp(48px, 6.5vw, 88px);
+  line-height: 0.98;
+}
+
+.med-hero h1 em,
+.med-intro h2 em,
+.med-section-heading h2 em,
+.med-closing h2 em {
+  font-weight: 400;
+}
+
+.med-hero-content p {
+  max-width: 420px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.med-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 27px;
+  padding: 15px 23px;
+  border: 1px solid var(--med-terracotta);
+  background: var(--med-terracotta);
+  color: #fff;
+  text-decoration: none;
+  font-size: 11px;
+  transition: background 0.25s ease, border-color 0.25s ease, gap 0.25s ease;
+}
+
+.med-button:hover {
+  gap: 32px;
+  border-color: #8c5034;
+  background: #8c5034;
+}
+
+.med-hero-caption {
+  position: absolute;
+  z-index: 1;
+  right: clamp(25px, 7vw, 100px);
+  bottom: 30px;
+  left: clamp(25px, 7vw, 100px);
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+}
+
+/* Seletor de idioma visível no cabeçalho */
+.site-header .language-selector select {
+  display: block;
+  min-width: 130px;
+  height: 44px;
+  padding: 0 32px 0 12px;
+  color: #282018;
+  background-color: #f7f3eb;
+  border: 1px solid #b58a6a;
+  border-radius: 2px;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 1;
+  visibility: visible;
+  appearance: auto;
+}
+
+.site-header .language-selector select option {
+  color: #282018;
+  background-color: #f7f3eb;
+}
+
+.med-booking {
+  position: relative;
+  z-index: 2;
+  padding: 0 clamp(18px, 7vw, 100px);
+  background: var(--med-cream);
+}
+
+.med-booking-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr auto;
+  align-items: center;
+  gap: 26px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 25px 32px;
+  border: 1px solid rgba(62, 54, 43, 0.08);
+  background: #fffdf9;
+  box-shadow: 0 15px 45px rgba(64, 49, 31, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Header: idioma e reserva lado a lado */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.language-selector {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.language-selector select {
+  position: static;
+  display: block;
+  width: auto;
+  min-width: 125px;
+  max-width: 160px;
+  height: 44px;
+  padding: 0 28px 0 10px;
+  border: 1px solid rgba(40, 32, 25, 0.25);
+  background: transparent;
+  color: #282018;
+  font: inherit;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.header-booking {
+  position: relative;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Evita que o cabeçalho comprima os controles em telas menores */
+@media (max-width: 900px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .language-selector select {
+    min-width: 110px;
+    max-width: 135px;
+  }
+}
+
+.med-booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.med-booking-field label {
+  color: #8c7b68;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.med-booking-field input,
+.med-booking-field select {
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid #ded5c8;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: var(--med-ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.med-booking-field input:focus,
+.med-booking-field select:focus {
+  border-bottom-color: var(--med-terracotta);
+}
+
+.med-booking-submit {
+  margin-top: 0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.med-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: clamp(45px, 8vw, 120px);
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 135px 40px;
+}
+
+.med-intro-image {
+  min-height: 520px;
+  background: url('/images/elara-mediterranean-interior.jpg') center / cover no-repeat;
+}
+
+.med-intro-content {
+  max-width: 480px;
+}
+
+.med-intro .eyebrow,
+.med-section-heading .eyebrow,
+.med-closing .eyebrow {
+  color: var(--med-terracotta);
+}
+
+.med-intro h2 {
+  margin: 25px 0;
+  font-size: clamp(43px, 5vw, 68px);
+  line-height: 1.04;
+}
+
+.med-intro-content p {
+  color: #716b60;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.med-text-link {
+  display: inline-flex;
+  gap: 22px;
+  margin-top: 22px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #b99b7e;
+  color: var(--med-ink);
+  text-decoration: none;
+  font-size: 11px;
+}
+
+.med-experiences {
+  padding: 110px clamp(22px, 7vw, 100px) 125px;
+  background: #eee6da;
+}
+
+.med-section-heading {
+  max-width: 1240px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.med-section-heading h2 {
+  margin: 22px 0 0;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.05;
+}
+
+.med-experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.med-experience-card {
+  position: relative;
+  display: block;
+  padding: 0 0 27px;
+  background: #fbf8f2;
+  color: var(--med-ink);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.med-experience-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(68, 52, 34, 0.1);
+}
+
+.med-experience-image {
+  height: 300px;
+  background-position: center;
+  background-size: cover;
+}
+
+.med-dining-image {
+  background-image: url('/images/elara-dining.jpg');
+}
+
+.med-wellness-image {
+  background-image: url('/images/elara-wellness.jpg');
+}
+
+.med-discovery-image {
+  background-image: url('/images/elara-local-discovery.jpg');
+}
+
+.med-card-number {
+  display: block;
+  margin: 24px 25px 12px;
+  color: var(--med-terracotta);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+}
+
+.med-experience-card h3 {
+  margin: 0 25px 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.med-experience-card p {
+  margin: 0 25px;
+  color: #777064;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.med-card-link {
+  display: inline-block;
+  margin: 20px 25px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #c8b39a;
+  font-size: 10px;
+}
+
+.med-closing {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 620px;
+  overflow: hidden;
+  background: #7c6d5b;
+}
+
+.med-closing-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(35, 33, 27, 0.55), rgba(35, 33, 27, 0.08)),
+    url('/images/elara-mediterranean-sunset.jpg') center / cover no-repeat;
+}
+
+.med-closing-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 100px 30px 100px clamp(28px, 9vw, 135px);
+  color: #fff;
+}
+
+.med-closing .eyebrow {
+  color: #f0d7b5;
+}
+
+.med-closing h2 {
+  margin: 25px 0 20px;
+  font-size: clamp(48px, 6vw, 78px);
+  line-height: 1;
+}
+
+.med-closing-content p {
+  max-width: 380px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@keyframes med-image-arrive {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes med-content-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .med-hero {
+    min-height: 700px;
+    height: 82vh;
+  }
+
+  .med-booking-bar {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .med-booking-submit {
+    grid-column: 1 / -1;
+  }
+
+  .med-intro {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 95px 28px;
+  }
+
+  .med-intro-image {
+    min-height: 430px;
+  }
+
+  .med-experience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .med-experience-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .med-hero {
+    min-height: 680px;
+    height: 88vh;
+  }
+
+  .med-hero-content {
+    padding: 175px 25px 100px;
+  }
+
+  .med-hero h1 {
+    font-size: clamp(43px, 12vw, 60px);
+  }
+
+  .med-hero-content p {
+    max-width: 330px;
+    font-size: 13px;
+  }
+
+  /* Brilho sofisticado nos cards de experiências */
+
+.med-experience-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(180, 145, 105, 0.18);
+  box-shadow: 0 8px 24px rgba(70, 52, 32, 0.06);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Reflexo que atravessa o card */
+.med-experience-card::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: -30%;
+  left: -75%;
+  width: 55%;
+  height: 160%;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 35%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0.08) 65%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.75s ease;
+  pointer-events: none;
+}
+
+/* Halo suave ao redor do card */
+.med-experience-card::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 rgba(185, 145, 95, 0);
+  transition: box-shadow 0.35s ease;
+  pointer-events: none;
+}
+
+
+.med-experience-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(185, 145, 95, 0.5);
+  box-shadow:
+    0 18px 38px rgba(70, 52, 32, 0.12),
+    0 0 22px rgba(185, 145, 95, 0.16);
+}
+
+.med-experience-card:hover::before {
+  left: 130%;
+}
+
+.med-experience-card:hover::after {
+  box-shadow: inset 0 0 28px rgba(185, 145, 95, 0.12);
+}
+
+/* Zoom delicado na imagem */
+.med-experience-image {
+  transition: transform 0.65s ease;
+}
+
+.med-experience-card:hover .med-experience-image {
+  transform: scale(1.035);
+}
+
+/* Acessibilidade: respeita quem prefere menos animação */
+@media (prefers-reduced-motion: reduce) {
+  .med-experience-card,
+  .med-experience-card::before,
+  .med-experience-card::after,
+  .med-experience-image {
+    transition: none;
+  }
+}
+
+  .med-hero-caption {
+    left: 20px;
+    right: 20px;
+    bottom: 22px;
+    font-size: 8px;
+  }
+
+  .med-booking {
+    padding: 0 15px;
+  }
+
+  .med-booking-bar {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 20px;
+  }
+
+  .med-booking-submit {
+    grid-column: auto;
+  }
+
+  .med-intro {
+    padding: 75px 24px;
+  }
+
+  .med-intro-image {
+    min-height: 340px;
+  }
+
+  .med-intro h2,
+  .med-section-heading h2 {
+    font-size: 43px;
+  }
+
+  .med-experiences {
+    padding: 80px 18px;
+  }
+
+  .med-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .med-experience-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .med-experience-card:last-child {
+    grid-column: auto;
+  }
+
+  .med-experience-image {
+    height: 260px;
+  }
+
+  .med-closing {
+    min-height: 560px;
+  }
+
+  .med-closing-content {
+    padding: 90px 25px;
+  }
+
+  .med-closing h2 {
+    font-size: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-hero-image,
+  .med-hero-content {
+    animation: none;
+  }
+
+  .med-button,
+  .med-experience-card {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-refined .hero-image,
+  .hero-refined .hero-content {
+    animation: none;
+  }
+
+  .hero-refined .hero-link,
+  .experience-refined .hero-link,
+  .closing-refined .closing-button {
+    transition: none;
+  }
+}
+
+.room-amenities ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 28px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.room-amenities li {
+  color: #62584d;
+  font-size: 14px;
+}
+
+.room-amenities li::before {
+  content: "—";
+  margin-right: 10px;
+  color: #a58d70;
+}
+
+.room-floor-plan {
+  width: 100%;
+  margin-top: 24px;
+  padding: 20px;
+  background: #f7f3ec;
+  border: 1px solid #e5ddd1;
+}
+
+.room-floor-plan svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.room-booking-card {
+  position: sticky;
+  top: 32px;
+  padding: 34px;
+  overflow: hidden;
+  border: 1px solid rgba(190, 157, 112, 0.42);
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      circle at 15% 0%,
+      rgba(222, 194, 153, 0.24),
+      transparent 42%
+    ),
+    linear-gradient(145deg, #fffdf9 0%, #f5eee3 100%);
+  box-shadow:
+    0 12px 35px rgba(50, 39, 27, 0.08),
+    0 0 24px rgba(190, 157, 112, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.room-booking-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(190, 157, 112, 0.7);
+  box-shadow:
+    0 18px 45px rgba(50, 39, 27, 0.12),
+    0 0 34px rgba(190, 157, 112, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.room-booking-card .eyebrow {
+  color: #92734f;
+  letter-spacing: 2.2px;
+}
+
+.room-price {
+  color: #29251f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.room-price span {
+  color: #817466;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+}
+
+.room-booking-button {
+  border-radius: 999px;
+  background: linear-gradient(135deg, #393027, #756047);
+  box-shadow: 0 7px 18px rgba(67, 52, 34, 0.18);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+/* Galeria de fotos com cards arredondados e brilho */
+.room-gallery {
+  gap: 18px;
+  overflow: visible;
+}
+
+.room-gallery img {
+  border-radius: 24px;
+  border: 1px solid rgba(210, 180, 135, 0.35);
+  box-shadow:
+    0 10px 28px rgba(40, 30, 20, 0.12),
+    0 0 18px rgba(210, 180, 135, 0.16);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.room-gallery img:hover {
+  transform: translateY(-5px);
+  border-color: rgba(210, 180, 135, 0.75);
+  box-shadow:
+    0 18px 36px rgba(40, 30, 20, 0.18),
+    0 0 30px rgba(210, 180, 135, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .room-gallery img {
+    transition: none;
+  }
+
+  .room-gallery img:hover {
+    transform: none;
+  }
+}
+.room-booking-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #51412e, #92764f);
+  box-shadow: 0 10px 24px rgba(67, 52, 34, 0.28);
+}
+
+@media (max-width: 900px) {
+  .room-booking-card {
+    position: static;
+  }
+}
+
+.room-booking-card {
+  position: sticky;
+  top: 32px;
+  padding: 32px;
+  background: #fffdf9;
+  border: 1px solid #e4ddd2;
+}
+
+.room-price {
+  margin: 18px 0 8px;
+  color: #29251f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+}
+
+.room-price span {
+  color: #71685e;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+}
+
+.room-price-note {
+  margin-bottom: 24px;
+  color: #81776b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.room-booking-button {
+  display: block;
+  padding: 16px 20px;
+  background: #29251f;
+  color: #fffdf9;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.room-booking-button:hover {
+  background: #65513e;
+}
+
+.room-not-found {
+  max-width: 900px;
+  margin: 100px auto;
+  padding: 40px;
+}
+
+@media (max-width: 900px) {
+  .room-detail-page {
+    padding: 40px 24px 72px;
+  }
+
+  .room-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .room-booking-card {
+    position: static;
+  }
+
+  .room-gallery {
+    grid-template-rows: repeat(2, minmax(150px, 220px));
+    margin-bottom: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .room-detail-page {
+    padding: 28px 18px 56px;
+  }
+
+  .room-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 260px 130px;
+    gap: 8px;
+  }
+
+  .room-gallery .room-gallery-main {
+    grid-column: 1 / 3;
+    grid-row: auto;
+  }
+
+  .room-specifications {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .room-amenities ul {
+    grid-template-columns: 1fr;
+  }
+
+  .room-description h2,
+  .room-amenities h2,
+  .room-floor-section h2 {
+    font-size: 30px;
+  }
+
+  .room-booking-card {
+    padding: 24px;
+  }
+}
+
+.no-rooms p {
+  color: #77736c;
+}
+
+.no-rooms button {
+  border: 1px solid var(--color-charcoal);
+  background: transparent;
+  padding: 12px 24px;
+  margin-top: 20px;
+}
+
+.accommodation-cta {
+  background: var(--color-charcoal);
+  color: var(--color-ivory);
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.accommodation-cta h2 {
+  font-family: var(--font-display);
+  font-size: clamp(50px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 0.98;
+  margin: 28px 0 40px;
+}
+
+@media (max-width: 760px) {
+  .accommodation-hero {
+    min-height: 500px;
+  }
+
+  .accommodation-hero-content {
+    padding: 90px 8%;
+  }
+
+  .accommodation-intro {
+    padding: 90px 8%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .accommodation-listing {
+    padding: 0 6% 90px;
+  }
+
+  .accommodation-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .guest-filter {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .accommodation-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .accommodation-card-heading h3 {
+    font-size: 30px;
+  }
+
+  .accommodation-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .accommodation-cta {
+    padding: 90px 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .category-filters button {
+    padding: 10px 14px;
+  }
+
+  .accommodation-card-heading {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .accommodation-card-amenities span {
+    font-size: 9px;
+  }
+}
+
+
+.closing-button:hover {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+@keyframes heroReveal {
+  from {
+    transform: scale(1.04);
+    opacity: 0.7;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1050px) {
+  .site-header {
+    padding: 0 4%;
+  }
+
+  .main-navigation {
+    gap: 18px;
+  }
+
+  .header-actions {
+    gap: 14px;
+  }
+
+  .booking-section {
+    padding: 0 4%;
+  }
+
+  .intro-section {
+    padding: 100px 8%;
+    gap: 50px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    height: 78px;
+  }
+
+  .brand-name {
+    font-size: 30px;
+    letter-spacing: 5px;
+  }
+
+  .brand-subtitle {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    padding: 12px 0;
+  }
+
+  .mobile-menu-button span {
+    display: block;
+    width: 24px;
+    height: 1px;
+    background: var(--color-charcoal);
+  }
+
+  .main-navigation {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    background: var(--color-ivory);
+    padding: 25px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    border-top: 1px solid #e6e0d7;
+  }
+
+  .main-navigation.is-open {
+    display: flex;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .header-booking {
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 600px;
+    height: 78vh;
+  }
+
+  .hero-content {
+    padding: 155px 8% 80px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 10vw, 70px);
+  }
+
+  .hero-content p {
+    font-size: 13px;
+    max-width: 320px;
+  }
+
+  .booking-section {
+    padding: 0 5%;
+  }
+
+  .booking-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .booking-field {
+    padding: 18px;
+  }
+
+  .booking-submit {
+    grid-column: 1 / -1;
+    min-height: 60px;
+  }
+
+  .intro-section {
+    padding: 90px 8%;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .intro-heading h2 {
+    font-size: 58px;
+  }
+
+  .rooms-section {
+    padding: 80px 6%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 48px;
+  }
+
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .room-image-link {
+    aspect-ratio: 4 / 3;
+  }
+
+  .room-card h3 {
+    font-size: 28px;
+  }
+
+  .experience-section {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-image {
+    min-height: 350px;
+  }
+
+  .experience-content {
+    padding: 80px 8%;
+  }
+
+  .experience-content h2 {
+    font-size: 58px;
+  }
+
+  .closing-section {
+    padding: 100px 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .header-actions {
+    gap: 8px;
+  }
+
+  .header-booking {
+    font-size: 9px;
+  }
+
+  /* Cabeçalho */
+.site-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 100px;
+  padding: 22px clamp(24px, 6vw, 90px);
+  background: #f7f3eb;
+  z-index: 20;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 2.5vw, 36px);
+  flex: 1;
+  min-width: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+/* Seletor de idioma */
+.language-selector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.language-selector select {
+  width: 150px;
+  max-width: 150px;
+  height: 42px;
+  padding: 0 34px 0 14px;
+  border: 1px solid #d8cfc1;
+  border-radius: 3px;
+  background: #f7f3eb;
+  color: #302b25;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  appearance: auto;
+}
+
+.language-selector select:focus {
+  outline: 1px solid #a96b4b;
+  outline-offset: 2px;
+}
+
+/* Botão de reserva */
+.header-booking {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 44px;
+  padding: 0 22px;
+  background: #a96b4b;
+  color: #fffaf3;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 12px;
+  transition: background 0.2s ease;
+}
+
+.header-booking:hover {
+  background: #875239;
+}
+
+/* Menu mobile */
+@media (max-width: 900px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 24px;
+  }
+
+  .main-navigation {
+    order: 3;
+    flex-basis: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .header-actions {
+    margin-left: auto;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    padding: 16px;
+  }
+
+  .header-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .language-selector select {
+    width: 125px;
+    max-width: 125px;
+  }
+
+  .main-navigation {
+    font-size: 12px;
+  }
+
+  .header-booking {
+    padding: 0 14px;
+    font-size: 11px;
+  }
+}
+
+  .language-selector select {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .booking-field {
+    padding: 14px 10px;
+  }
+
+  .booking-field input,
+  .booking-field select {
+    font-size: 11px;
+  }
+
+  .intro-heading h2,
+  .experience-content h2 {
+    font-size: 48px;
+  }
+
+  .room-card-content {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================
+   ELARA — HEADER PREMIUM ATUALIZADO
+   Compatível com o componente Header.tsx atualizado
+========================================================= */
+
+.elara-header {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  background: #f7f3eb;
+  border-bottom: 1px solid rgba(104, 83, 59, 0.12);
+}
+
+.elara-header,
+.elara-header * {
+  box-sizing: border-box;
+}
+
+.elara-header-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 36px;
+  width: min(100%, 1600px);
+  min-height: 100px;
+  margin: 0 auto;
+  padding: 18px clamp(24px, 6vw, 90px);
+}
+
+.elara-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #292720;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.elara-brand-name {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  line-height: 1;
+}
+
+.elara-brand-subtitle {
+  margin-top: 8px;
+  color: #8b7c69;
+  font-size: 8px;
+  letter-spacing: 0.28em;
+}
+
+.elara-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 2.6vw, 38px);
+  min-width: 0;
+}
+
+.elara-navigation a {
+  position: relative;
+  padding: 8px 0;
+  color: #514a40;
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.elara-navigation a::after {
+  position: absolute;
+  right: 0;
+  bottom: 2px;
+  left: 0;
+  height: 1px;
+  background: #a96543;
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.elara-navigation a:hover,
+.elara-navigation a.active {
+  color: #a96543;
+}
+
+.elara-navigation a:hover::after,
+.elara-navigation a.active::after {
+  transform: scaleX(1);
+}
+
+.elara-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  min-width: 0;
+}
+
+.elara-language {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.elara-language-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 91px;
+  min-height: 43px;
+  padding: 0 13px;
+  border: 1px solid #d9cfc0;
+  border-radius: 3px;
+  background: transparent;
+  color: #373128;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.elara-language-trigger:hover,
+.elara-language-trigger.is-open {
+  border-color: #ad8968;
+  background: #eee7dc;
+}
+
+.elara-language-current-flag {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.elara-language-current-name {
+  letter-spacing: 0.08em;
+}
+
+.elara-language-chevron {
+  color: #9a8067;
+  font-size: 17px;
+  transition: transform 0.25s ease;
+}
+
+.elara-language-trigger.is-open .elara-language-chevron {
+  transform: rotate(180deg);
+}
+
+.elara-language-dropdown {
+  position: absolute;
+  top: calc(100% + 13px);
+  right: 0;
+  z-index: 200;
+  width: 245px;
+  max-height: min(420px, 70vh);
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid rgba(175, 145, 110, 0.3);
+  background: #fffdf9;
+  box-shadow: 0 18px 50px rgba(45, 36, 25, 0.14);
+  animation: elara-language-appear 0.22s ease both;
+}
+
+/* =========================================================
+   ELARA HOME — refinamento visual mediterrâneo
+   Cole este bloco NO FINAL do seu arquivo CSS atual.
+   Mantém a imagem estática e as classes já usadas no TSX.
+   ========================================================= */
+
+.mediterranean-home {
+  --med-cream: #f7f3eb;
+  --med-sand: #e9dfd0;
+  --med-terracotta: #a96543;
+  --med-olive: #77745b;
+  --med-ink: #292a24;
+  overflow: clip;
+}
+
+.med-hero {
+  min-height: min(780px, 88svh);
+  height: min(880px, 88svh);
+  isolation: isolate;
+}
+
+.med-hero-image {
+  background-image:
+    linear-gradient(90deg, rgba(24, 27, 22, .58) 0%, rgba(24, 27, 22, .27) 48%, rgba(24, 27, 22, .04) 100%),
+    linear-gradient(0deg, rgba(24, 27, 22, .22), transparent 36%),
+    url('/images/elara-mediterranean-hero.jpg');
+  background-position: center 52%;
+  transform-origin: center;
+  animation: elara-hero-zoom 1.8s cubic-bezier(.2,.65,.25,1) both;
+}
+
+.med-hero-content {
+  max-width: 820px;
+  padding-top: clamp(165px, 22vh, 235px);
+  animation: elara-copy-rise 1s .18s cubic-bezier(.2,.7,.2,1) both;
+}
+
+.med-hero-content .eyebrow,
+.med-hero-content h1,
+.med-hero-content p,
+.med-hero-content .med-button {
+  text-shadow: 0 2px 24px rgba(0,0,0,.16);
+}
+
+.med-hero h1 {
+  max-width: 760px;
+  font-size: clamp(54px, 7.1vw, 102px);
+  line-height: .94;
+  letter-spacing: -.055em;
+}
+
+.med-hero h1 em,
+.med-intro h2 em,
+.med-section-heading h2 em,
+.med-closing h2 em {
+  font-style: italic;
+}
+
+.med-hero-content p {
+  max-width: 440px;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.med-button {
+  min-height: 50px;
+  padding: 0 24px;
+  letter-spacing: .08em;
+  transition: transform .3s ease, background .3s ease, border-color .3s ease, gap .3s ease;
+}
+
+.med-button:hover {
+  transform: translateY(-2px);
+}
+
+.med-hero-caption {
+  bottom: 34px;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.med-booking {
+  padding-inline: clamp(18px, 7vw, 100px);
+}
+
+.med-booking-bar {
+  position: relative;
+  z-index: 3;
+  gap: 0;
+  padding: 25px 28px;
+  border: 1px solid rgba(91, 73, 54, .12);
+  box-shadow: 0 22px 65px rgba(64, 49, 31, .11);
+  transform: translateY(-28px);
+}
+
+.med-booking-field {
+  min-height: 70px;
+  justify-content: center;
+  padding: 0 22px;
+  border-right: 1px solid #e9e1d6;
+}
+
+.med-booking-field:first-child { padding-left: 8px; }
+.med-booking-field:nth-child(3) { border-right: 0; }
+
+.med-booking-field label {
+  color: #9b7558;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .16em;
+}
+
+.med-booking-field input,
+.med-booking-field select {
+  min-height: 34px;
+  padding: 5px 0;
+  border-bottom: 1px solid #d9cdbd;
+  font-size: 13px;
+}
+
+.med-booking-field input:focus,
+.med-booking-field select:focus {
+  border-bottom-color: var(--med-terracotta);
+  outline: none;
+}
+
+.med-booking-submit {
+  min-height: 58px;
+  margin-left: 18px;
+  padding-inline: 23px;
+  box-shadow: none;
+}
+
+.med-intro {
+  padding-top: 105px;
+  padding-bottom: 140px;
+}
+
+.med-intro-image {
+  min-height: 570px;
+  position: relative;
+  background-position: center;
+  box-shadow: 22px 22px 0 #e9dfd0;
+}
+
+.med-intro-content p,
+.med-experience-card p,
+.med-closing-content p {
+  font-size: 13px;
+  line-height: 2.05;
+}
+
+.med-intro h2,
+.med-section-heading h2,
+.med-closing h2 {
+  letter-spacing: -.045em;
+}
+
+.med-text-link {
+  transition: color .25s ease, gap .25s ease;
+}
+.med-text-link:hover { color: var(--med-terracotta); gap: 30px; }
+
+.med-experiences {
+  position: relative;
+  padding-top: 120px;
+  padding-bottom: 135px;
+}
+
+.med-experience-grid { gap: 26px; }
+
+.med-experience-card {
+  overflow: hidden;
+  border: 1px solid rgba(91, 73, 54, .08);
+  box-shadow: 0 8px 28px rgba(64, 49, 31, .045);
+}
+
+.med-experience-image {
+  height: clamp(230px, 25vw, 330px);
+  transition: transform .8s cubic-bezier(.2,.65,.25,1), filter .5s ease;
+}
+
+.med-experience-card:hover .med-experience-image {
+  transform: scale(1.045);
+  filter: saturate(1.05);
+}
+
+.med-experience-card:hover { transform: translateY(-7px); }
+
+.med-closing { min-height: 650px; isolation: isolate; }
+
+.med-closing-image {
+  transform: scale(1.015);
+  transition: transform 1.2s ease;
+}
+.med-closing:hover .med-closing-image { transform: scale(1.045); }
+
+/* Animações discretas: respeitam a preferência por movimento reduzido. */
+@keyframes elara-hero-zoom {
+  from { opacity: .65; transform: scale(1.075); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes elara-copy-rise {
+  from { opacity: 0; transform: translate3d(0, 24px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@media (max-width: 900px) {
+  .med-hero { min-height: 690px; height: 78svh; }
+  .med-booking-bar { grid-template-columns: 1fr 1fr; padding: 22px; }
+  .med-booking-field { padding: 12px 16px; }
+  .med-booking-field:nth-child(2) { border-right: 0; }
+  .med-booking-field:nth-child(3) { border-right: 0; }
+  .med-booking-submit { grid-column: 1 / -1; margin: 12px 0 0; }
+  .med-intro { grid-template-columns: 1fr; gap: 55px; padding: 90px 28px; }
+  .med-intro-image { min-height: 440px; }
+  .med-experience-grid { grid-template-columns: 1fr 1fr; }
+  .med-experience-card:last-child { grid-column: 1 / -1; }
+  .med-experience-card:last-child .med-experience-image { height: 340px; }
+}
+
+@media (max-width: 600px) {
+  .med-hero { min-height: 650px; height: 82svh; }
+  .med-hero-image {
+    background-image:
+      linear-gradient(90deg, rgba(24, 27, 22, .52), rgba(24, 27, 22, .12)),
+      linear-gradient(0deg, rgba(24, 27, 22, .28), transparent 50%),
+      url('/images/elara-mediterranean-hero.jpg');
+    background-position: 58% center;
+  }
+  .med-hero-content { padding: 190px 26px 100px; }
+  .med-hero h1 { font-size: clamp(48px, 13vw, 68px); }
+  .med-hero-content p { max-width: 330px; font-size: 13px; }
+  .med-hero-caption { left: 24px; right: 24px; bottom: 22px; gap: 18px; font-size: 8px; }
+  .med-booking { padding-inline: 16px; }
+  .med-booking-bar { grid-template-columns: 1fr; padding: 16px; transform: translateY(-18px); }
+  .med-booking-field,
+  .med-booking-field:first-child,
+  .med-booking-field:nth-child(2),
+  .med-booking-field:nth-child(3) {
+    min-height: auto;
+    padding: 13px 4px;
+    border-right: 0;
+    border-bottom: 1px solid #e9e1d6;
+  }
+  .med-booking-field input,
+  .med-booking-field select { min-height: 38px; }
+  .med-booking-submit { grid-column: auto; width: 100%; margin: 14px 0 0; }
+  .med-intro { padding: 65px 24px 85px; }
+  .med-intro-image { min-height: 340px; box-shadow: 12px 12px 0 #e9dfd0; }
+  .med-intro h2 { font-size: clamp(42px, 11vw, 56px); }
+  .med-experiences { padding: 80px 20px 90px; }
+  .med-section-heading { margin-bottom: 35px; }
+  .med-experience-grid { grid-template-columns: 1fr; gap: 20px; }
+  .med-experience-card:last-child { grid-column: auto; }
+  .med-experience-card:last-child .med-experience-image,
+  .med-experience-image { height: 260px; }
+  .med-closing { min-height: 570px; }
+  .med-closing-content { padding: 85px 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-hero-image,
+  .med-hero-content { animation: none !important; }
+  .med-button,
+  .med-experience-card,
+  .med-experience-image,
+  .med-closing-image { transition: none !important; }
+}
+
+
+.elara-language-heading {
+  display: block;
+  padding: 10px 12px 13px;
+  color: #a08a70;
+  font-size: 9px;
+  letter-spacing: 0.17em;
+}
+
+.elara-language-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 42px;
+  gap: 12px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #51483e;
+  font-family: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.elara-language-item:hover,
+.elara-language-item.is-active {
+  background: #f4eee4;
+  color: #a96543;
+}
+
+.elara-language-item-flag {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.elara-language-item-name {
+  flex: 1;
+}
+
+.elara-language-check {
+  color: #a96543;
+  font-size: 14px;
+}
+
+.elara-booking-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 44px;
+  padding: 0 19px;
+  background: #a96543;
+  color: #fffaf3;
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.elara-booking-link:hover {
+  background: #875239;
+  transform: translateY(-2px);
+}
+
+.elara-booking-link span {
+  font-size: 15px;
+}
+
+.elara-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+  width: 43px;
+  height: 43px;
+  padding: 0;
+  border: 1px solid #d9cfc0;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* =========================================================
+   ELARA — PALETA MEDITERRÂNEA QUENTE
+   Cole este bloco NO FINAL do CSS principal.
+   Não substitui nem remove os estilos existentes.
+   ========================================================= */
+
+:root {
+  --med-cream: #e9decc;
+  --med-ink: #39372f;
+  --med-terracotta: #ad6849;
+  --med-sand: #d8c5a9;
+  --med-stone: #c8b69c;
+  --med-olive: #62664b;
+  --med-olive-dark: #444936;
+  --med-paper: #f0e8da;
+}
+
+/* Fundo geral: sai o branco frio */
+html,
+body,
+#root {
+  background: #e9decc;
+  color: var(--med-ink);
+}
+
+.home-page,
+.mediterranean-home {
+  background:
+    radial-gradient(ellipse at 15% 38%, rgba(255,255,255,.22), transparent 42%),
+    #e9decc !important;
+  color: var(--med-ink);
+}
+
+/* Cabeçalho em tom de linho */
+.site-header {
+  background: #e6dac7 !important;
+  border-bottom: 1px solid rgba(76, 64, 48, .12);
+}
+
+.site-header .brand,
+.site-header .brand-name,
+.site-header .brand-subtitle,
+.site-header .main-navigation a {
+  color: #39372f;
+}
+
+.site-header .main-navigation a:hover {
+  color: var(--med-terracotta);
+}
+
+.site-header .language-selector select {
+  background: #eee5d7 !important;
+  border-color: rgba(76, 64, 48, .25);
+  color: #39372f;
+}
+
+.site-header .header-booking {
+  background: var(--med-terracotta);
+  color: #fff9f0;
+}
+
+/* Hero mantém a fotografia e recebe uma moldura de cor */
+.med-hero {
+  background: #9b8063;
+}
+
+.med-hero-image {
+  filter: saturate(.88) sepia(.08);
+}
+
+.med-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(36, 34, 27, .18), transparent 72%);
+}
+
+.med-hero-content,
+.med-hero-caption {
+  z-index: 1;
+}
+
+/* Barra de reservas: creme, não branco puro */
+.med-booking {
+  background: #e9decc !important;
+}
+
+.med-booking-bar {
+  background: #f0e8da !important;
+  border: 1px solid rgba(91, 72, 51, .15);
+  box-shadow: 0 18px 45px rgba(74, 57, 37, .09);
+}
+
+.med-booking-field + .med-booking-field {
+  border-left-color: rgba(91, 72, 51, .14);
+}
+
+.med-booking-field label {
+  color: #8b654d;
+}
+
+.med-booking-field input,
+.med-booking-field select {
+  color: #39372f;
+  border-bottom-color: #c9b79e;
+}
+
+.med-booking-field input:focus,
+.med-booking-field select:focus {
+  border-bottom-color: var(--med-terracotta);
+}
+
+.med-booking-submit,
+.med-button {
+  background: var(--med-terracotta);
+  border-color: var(--med-terracotta);
+  color: #fff9f0;
+}
+
+.med-booking-submit:hover,
+.med-button:hover {
+  background: #895239;
+  border-color: #895239;
+}
+
+/* Seção de boas-vindas: areia quente */
+.med-intro {
+  background: #e9decc;
+}
+
+.med-intro h2,
+.med-section-heading h2 {
+  color: #39372f;
+}
+
+.med-intro-content p {
+  color: #716657;
+}
+
+.med-intro-image {
+  border-radius: 48% 48% 2px 2px;
+  box-shadow: 0 22px 55px rgba(76, 57, 35, .13);
+}
+
+/* Experiências: oliva profundo para criar contraste */
+.med-experiences {
+  background: #62664b !important;
+}
+
+.med-section-heading .eyebrow,
+.med-section-heading h2 {
+  color: #f1e7d7 !important;
+}
+
+.med-experience-card {
+  overflow: hidden;
+  background: #eee5d7 !important;
+  color: #39372f;
+}
+
+.med-experience-card p {
+  color: #766b5b;
+}
+
+.med-card-number,
+.med-card-link {
+  color: #a35f42;
+}
+
+.med-experience-image {
+  transition: transform .65s cubic-bezier(.2,.7,.2,1);
+}
+
+.med-experience-card:hover .med-experience-image {
+  transform: scale(1.035);
+}
+
+/* Fechamento preserva a foto, com tonalidade mais quente */
+.med-closing {
+  background: #75634e;
+}
+
+.med-closing-image {
+  filter: saturate(.82) sepia(.12);
+}
+
+.med-closing .med-button {
+  background: #b77955;
+  border-color: #b77955;
+}
+
+/* Intro de abertura — mantém o contraste cinematográfico original */
+.elara-intro {
+  color: #f8f2e8 !important;
+  background: #292820 !important;
+}
+
+.elara-intro-backdrop {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(25, 27, 23, 0.28) 0%,
+      rgba(25, 27, 23, 0.42) 45%,
+      rgba(25, 27, 23, 0.68) 100%
+    ),
+    url("/images/elara-mediterranean-hero.jpg") center / cover no-repeat !important;
+}
+
+/* Garante a leitura dos elementos da abertura sobre a fotografia */
+.elara-intro-welcome,
+.elara-intro-monogram {
+  color: #ddc18d !important;
+}
+
+.elara-intro-kicker,
+.elara-intro-content p,
+.elara-intro-location {
+  color: rgba(248, 242, 232, 0.84) !important;
+}
+
+.elara-intro-wordmark h2 {
+  color: #fffaf1 !important;
+}
+
+.elara-intro-rule {
+  background: rgba(220, 190, 137, 0.28);
+}
+
+/* Evita que seções genéricas da Home voltem ao branco */
+.mediterranean-home section {
+  scroll-margin-top: 90px;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 900px) {
+  .med-booking-bar {
+    background: #f0e8da !important;
+  }
+
+  .med-intro {
+    background: #e9decc;
+  }
+
+  .med-experiences {
+    padding-top: 82px;
+    padding-bottom: 88px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    background: #e6dac7 !important;
+  }
+
+  .med-booking-bar {
+    padding: 22px 18px;
+  }
+
+  .med-intro {
+    padding-top: 78px;
+    padding-bottom: 78px;
+  }
+
+  .med-intro-image {
+    min-height: 360px;
+  }
+
+  .med-experiences {
+    padding-inline: 18px;
+  }
+
+  .med-experience-card {
+    background: #eee5d7 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .med-hero-image,
+  .med-experience-image {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+.elara-mobile-toggle span {
+  display: block;
+  width: 19px;
+  height: 1px;
+  background: #373128;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.elara-mobile-toggle.is-open span:first-child {
+  transform: translateY(3.5px) rotate(45deg);
+}
+
+.elara-mobile-toggle.is-open span:last-child {
+  transform: translateY(-3.5px) rotate(-45deg);
+}
+
+@keyframes elara-language-appear {
+  from { opacity: 0; transform: translateY(-7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1100px) {
+  .elara-header-inner {
+    gap: 22px;
+    padding-inline: 28px;
+  }
+
+  .elara-navigation {
+    gap: 17px;
+  }
+
+  .elara-navigation a {
+    font-size: 11px;
+  }
+
+  .elara-header-actions {
+    gap: 10px;
+  }
+
+  .elara-booking-link {
+    padding-inline: 13px;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 800px) {
+  .elara-header-inner {
+    grid-template-columns: 1fr auto;
+    min-height: 82px;
+    gap: 15px;
+    padding: 15px 22px;
+  }
+
+  .elara-brand-name {
+    font-size: 30px;
+  }
+
+  .elara-brand-subtitle {
+    font-size: 7px;
+  }
+
+  .elara-mobile-toggle {
+    display: flex;
+  }
+
+  .elara-navigation {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 24px 22px;
+    border-top: 1px solid #e7ded1;
+    background: #f7f3eb;
+    box-shadow: 0 18px 25px rgba(45, 36, 25, 0.08);
+  }
+
+  .elara-navigation.is-open {
+    display: flex;
+    animation: elara-mobile-menu-appear 0.25s ease both;
+  }
+
+  .elara-navigation a {
+    padding: 15px 4px;
+    border-bottom: 1px solid rgba(104, 83, 59, 0.1);
+    font-size: 13px;
+  }
+
+  .elara-navigation a::after {
+    display: none;
+  }
+
+  .elara-booking-link {
+    min-height: 42px;
+    padding-inline: 13px;
+    font-size: 9px;
+  }
+}
+
+@keyframes elara-mobile-menu-appear {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .elara-header-inner {
+    padding-inline: 15px;
+  }
+
+  .elara-brand-name {
+    font-size: 26px;
+  }
+
+  .elara-brand-subtitle {
+    font-size: 6px;
+    letter-spacing: 0.2em;
+  }
+
+  .elara-header-actions {
+    gap: 7px;
+  }
+
+  .elara-language-trigger {
+    min-width: 70px;
+    min-height: 40px;
+    gap: 6px;
+    padding-inline: 9px;
+  }
+
+  .elara-language-current-name {
+    font-size: 10px;
+  }
+
+  .elara-booking-link {
+    display: none;
+  }
+
+  .elara-mobile-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .elara-language-dropdown {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    width: min(280px, calc(100vw - 36px));
+    max-height: 80vh;
+    transform: translate(-50%, -50%);
+    animation: elara-language-mobile-appear 0.22s ease both;
+  }
+}
+
+@keyframes elara-language-mobile-appear {
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 8px)); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elara-header *,
+  .elara-header *::before,
+  .elara-header *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =====================================================
+   ELARA — BOTÃO DE EXPERIÊNCIA VIRTUAL
+   Adicionado sem remover ou substituir os estilos existentes.
+===================================================== */
+.room-virtual-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  margin-top: 14px;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  border: 1px solid #a58d70;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fffdf9 0%, #f4ecdf 100%);
+  color: #594936;
+  text-decoration: none;
+  text-align: center;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  box-shadow: 0 5px 18px rgba(80, 61, 39, 0.08);
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.room-virtual-button span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 14px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.room-virtual-button:hover {
+  transform: translateY(-2px);
+  border-color: #80694f;
+  background: linear-gradient(135deg, #80694f 0%, #514333 100%);
+  color: #fffaf2;
+  box-shadow: 0 10px 25px rgba(80, 61, 39, 0.2),
+    0 0 22px rgba(190, 157, 112, 0.18);
+}
+
+.room-virtual-button:hover span {
+  transform: translate(2px, -2px);
+}
+
+.room-virtual-button:focus-visible {
+  outline: 2px solid #a96745;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .room-virtual-button {
+    min-height: 50px;
+    padding: 13px 16px;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .room-virtual-button,
+  .room-virtual-button span {
+    transition: none;
+  }
+
+  .room-virtual-button:hover {
+    transform: none;
+  }
+}

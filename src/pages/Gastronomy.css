@@ -1,0 +1,1167 @@
+/* ELARA — Gastronomy */
+.gastronomy-page {
+    --gastro-ink: #39372f;
+    --gastro-cream: #eee5d7;
+    --gastro-sand: #d9c7aa;
+    --gastro-terracotta: #ad6849;
+    --gastro-olive: #62664b;
+    width: 100%;
+    overflow: hidden;
+    color: var(--gastro-ink);
+    background: var(--gastro-cream)
+}
+
+.gastronomy-page * {
+    box-sizing: border-box
+}
+
+.gastro-hero {
+    position: relative;
+    min-height: min(790px, calc(100vh - 80px));
+    display: flex;
+    align-items: flex-end;
+    padding: clamp(90px, 12vw, 170px) clamp(26px, 8vw, 128px) 105px;
+    isolation: isolate;
+    background: #665c49;
+    color: #fbf5e9
+}
+
+.gastro-hero-image,
+.gastro-closing>img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2
+}
+
+.gastro-hero-image {
+    object-position: center 54%;
+    animation: gastroHeroReveal 1.4s ease both
+}
+
+.gastro-hero-shade,
+.gastro-closing-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(25, 27, 22, .68), rgba(25, 27, 22, .34) 55%, rgba(25, 27, 22, .08)), linear-gradient(0deg, rgba(25, 27, 22, .45), transparent 55%)
+}
+
+.gastro-hero-content {
+    width: min(760px, 100%);
+    animation: gastroTextReveal 1s .2s ease both
+}
+
+.gastro-eyebrow {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #d8bd8b;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .28em;
+    line-height: 1.6;
+    text-transform: uppercase
+}
+
+.gastro-hero h1,
+.gastro-section-heading h2,
+.gastro-philosophy-copy h2,
+.gastro-closing h2 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    letter-spacing: -.055em
+}
+
+.gastro-hero h1 {
+    max-width: 760px;
+    font-size: clamp(54px, 8vw, 112px);
+    line-height: .98
+}
+
+.gastro-hero-content>p {
+    max-width: 520px;
+    margin: 28px 0 30px;
+    color: rgba(251, 245, 233, .86);
+    font-size: 15px;
+    line-height: 1.9
+}
+
+.gastro-hero-link {
+    display: inline-flex;
+    gap: 24px;
+    align-items: center;
+    padding-bottom: 9px;
+    border-bottom: 1px solid rgba(239, 222, 190, .65);
+    color: #fbf5e9;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-decoration: none;
+    transition: gap .25s, color .25s
+}
+
+.gastro-hero-link:hover {
+    gap: 34px;
+    color: #e1c38f
+}
+
+.gastro-hero-caption {
+    position: absolute;
+    right: clamp(26px, 5vw, 76px);
+    bottom: 34px;
+    color: rgba(255, 248, 235, .72);
+    font-size: 9px;
+    letter-spacing: .22em
+}
+
+.gastro-philosophy {
+    display: grid;
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
+    gap: clamp(48px, 8vw, 130px);
+    align-items: center;
+    padding: clamp(90px, 12vw, 170px) clamp(26px, 10.5vw, 170px);
+    background: #e9decc
+}
+
+.gastro-philosophy-image-wrap {
+    position: relative;
+    min-height: 570px
+}
+
+.gastro-philosophy-image-wrap img {
+    display: block;
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+    border-radius: 48% 48% 2px 2px;
+    box-shadow: 0 28px 70px rgba(66, 52, 34, .15)
+}
+
+.gastro-philosophy-copy {
+    max-width: 520px
+}
+
+.gastro-eyebrow-dark {
+    color: #9a684c
+}
+
+.gastro-philosophy-copy h2 {
+    font-size: clamp(42px, 5.2vw, 70px);
+    line-height: 1.04
+}
+
+.gastro-philosophy-copy p {
+    margin: 28px 0 0;
+    color: #756b5c;
+    font-size: 14px;
+    line-height: 2
+}
+
+.gastro-signature {
+    display: inline-block;
+    margin-top: 42px;
+    color: #927455;
+    font-size: 10px;
+    letter-spacing: .25em
+}
+
+.gastro-signature i {
+    padding: 0 8px;
+    color: #b77a58;
+    font-style: normal
+}
+
+.gastro-menu {
+    padding: clamp(85px, 10vw, 135px) clamp(22px, 8vw, 120px) clamp(90px, 11vw, 145px);
+    background: #eee5d7
+}
+
+.gastro-section-heading {
+    max-width: 850px;
+    margin: 0 auto 42px;
+    text-align: center
+}
+
+.gastro-section-heading h2 {
+    color: #39372f;
+    font-size: clamp(43px, 5.5vw, 76px);
+    line-height: 1.05
+}
+
+.gastro-section-heading>p {
+    max-width: 570px;
+    margin: 20px auto 0;
+    color: #756b5c;
+    font-size: 14px;
+    line-height: 1.9
+}
+
+.gastro-demo-label {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 8px 12px;
+    border: 1px solid #b99a78;
+    color: #8b684d;
+    font-size: 9px;
+    letter-spacing: .2em
+}
+
+.gastro-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 0 auto 42px
+}
+
+.gastro-filters button {
+    padding: 11px 19px;
+    border: 1px solid rgba(98, 102, 75, .35);
+    border-radius: 40px;
+    background: transparent;
+    color: #62664b;
+    font: inherit;
+    font-size: 11px;
+    letter-spacing: .04em;
+    cursor: pointer;
+    transition: background .25s, color .25s, border .25s, transform .25s
+}
+
+.gastro-filters button:hover {
+    transform: translateY(-2px);
+    border-color: #62664b
+}
+
+.gastro-filters button.active {
+    background: #62664b;
+    color: #fff8ed;
+    border-color: #62664b
+}
+
+.gastro-dish-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1320px;
+    margin: auto
+}
+
+.gastro-dish-card {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: #f7f1e8;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    animation: gastroCardIn .5s both;
+    transition: transform .35s, box-shadow .35s
+}
+
+.gastro-dish-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 22px 45px rgba(57, 55, 47, .13)
+}
+
+.gastro-dish-photo {
+    position: relative;
+    display: block;
+    height: clamp(220px, 24vw, 330px);
+    overflow: hidden;
+    background: #d6c8b5
+}
+
+.gastro-dish-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2, .7, .2, 1)
+}
+
+.gastro-dish-card:hover img {
+    transform: scale(1.07)
+}
+
+.gastro-dish-tag {
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    padding: 8px 11px;
+    background: rgba(247, 241, 232, .92);
+    color: #795d43;
+    font-size: 9px;
+    letter-spacing: .08em
+}
+
+.gastro-dish-open {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    display: grid;
+    place-items: center;
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: #f7f1e8;
+    color: #39372f;
+    font-size: 19px;
+    transition: transform .25s
+}
+
+.gastro-dish-card:hover .gastro-dish-open {
+    transform: rotate(45deg)
+}
+
+.gastro-dish-info {
+    display: block;
+    padding: 23px 25px 25px
+}
+
+.gastro-dish-subtitle {
+    display: block;
+    color: #9a7658;
+    font-size: 10px;
+    letter-spacing: .1em
+}
+
+.gastro-dish-name {
+    display: block;
+    margin: 9px 0 20px;
+    color: #39372f;
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 2.4vw, 31px);
+    font-weight: 400;
+    letter-spacing: -.035em
+}
+
+.gastro-dish-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 1px solid rgba(98, 102, 75, .2);
+    color: #786d5d;
+    font-size: 10px;
+    letter-spacing: .06em
+}
+
+.gastro-dish-bottom strong {
+    color: #62664b;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 400
+}
+
+.gastro-demo-note {
+    max-width: 760px;
+    margin: 35px auto 0;
+    color: #887d6d;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.8
+}
+
+.gastro-experiences {
+    padding: clamp(90px, 10vw, 140px) clamp(26px, 8vw, 128px) clamp(100px, 12vw, 160px);
+    background: #62664b
+}
+
+.gastro-experiences .gastro-section-heading h2 {
+    color: #f2e9da
+}
+
+.gastro-experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1380px;
+    margin: auto
+}
+
+.gastro-experience-card {
+    overflow: hidden;
+    background: #eee5d7;
+    border-radius: 3px
+}
+
+.gastro-card-image {
+    height: clamp(240px, 27vw, 360px);
+    overflow: hidden
+}
+
+.gastro-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s
+}
+
+.gastro-experience-card:hover img {
+    transform: scale(1.045)
+}
+
+.gastro-card-copy {
+    min-height: 225px;
+    padding: 28px 30px 34px
+}
+
+.gastro-card-number {
+    color: #a66d4e;
+    font-size: 9px;
+    letter-spacing: .2em
+}
+
+.gastro-card-copy h3 {
+    margin: 17px 0 12px;
+    color: #39372f;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 2.5vw, 34px);
+    font-weight: 400
+}
+
+.gastro-card-copy p {
+    margin: 0;
+    color: #766b5b;
+    font-size: 13px;
+    line-height: 1.9
+}
+
+.gastro-closing {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 26px;
+    isolation: isolate;
+    color: #f8f1e5;
+    text-align: center;
+    background: #4a4938
+}
+
+.gastro-closing>img {
+    object-position: center 58%
+}
+
+.gastro-closing-overlay {
+    background: rgba(31, 33, 27, .58)
+}
+
+.gastro-closing-content {
+    width: min(760px, 100%)
+}
+
+.gastro-closing h2 {
+    font-size: clamp(44px, 6.5vw, 82px);
+    line-height: 1.03
+}
+
+.gastro-closing-content>p {
+    max-width: 520px;
+    margin: 25px auto 36px;
+    color: rgba(248, 241, 229, .82);
+    font-size: 14px;
+    line-height: 1.9
+}
+
+.gastro-closing-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px 36px
+}
+
+.gastro-closing-links a {
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(225, 195, 143, .7);
+    color: #f8f1e5;
+    font-size: 11px;
+    letter-spacing: .1em;
+    text-decoration: none
+}
+
+.gastro-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(27, 28, 23, .76);
+    backdrop-filter: blur(8px);
+    animation: gastroFade .25s both
+}
+
+.gastro-modal {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    width: min(1000px, 100%);
+    max-height: min(760px, 90vh);
+    overflow: auto;
+    background: #f2eadd;
+    box-shadow: 0 30px 100px rgba(0, 0, 0, .3);
+    animation: gastroModalIn .35s cubic-bezier(.2, .8, .2, 1) both
+}
+
+.gastro-modal-close {
+    position: absolute;
+    z-index: 2;
+    top: 15px;
+    right: 15px;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: #f2eadd;
+    color: #39372f;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer
+}
+
+.gastro-modal-image {
+    min-height: 540px;
+    background: #d7c8b5
+}
+
+.gastro-modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block
+}
+
+.gastro-modal-content {
+    align-self: center;
+    padding: clamp(30px, 5vw, 62px)
+}
+
+.gastro-modal-content .gastro-eyebrow {
+    margin-bottom: 23px
+}
+
+.gastro-modal-content h2 {
+    margin: 8px 0 17px;
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -.04em
+}
+
+.gastro-modal-content>p {
+    color: #756b5c;
+    font-size: 13px;
+    line-height: 1.9
+}
+
+.gastro-modal-content h3 {
+    margin: 27px 0 12px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 400
+}
+
+.gastro-modal-content ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+
+.gastro-modal-content li {
+    padding: 8px 11px;
+    background: #e6dac8;
+    color: #75634f;
+    font-size: 10px
+}
+
+.gastro-modal-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #d4c4ae;
+    color: #8a7a66;
+    font-size: 11px
+}
+
+.gastro-modal-price strong {
+    color: #62664b;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400
+}
+
+.gastro-modal-action {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: 0;
+    background: #62664b;
+    color: #fff8ed;
+    font-size: 11px;
+    letter-spacing: .12em;
+    cursor: pointer;
+    transition: background .2s
+}
+
+.gastro-modal-action:hover {
+    background: #494d36
+}
+
+@keyframes gastroHeroReveal {
+    from {
+        transform: scale(1.045);
+        opacity: .75
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+@keyframes gastroTextReveal {
+    from {
+        transform: translateY(24px);
+        opacity: 0
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1
+    }
+}
+
+@keyframes gastroCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@keyframes gastroFade {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes gastroModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(.98)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1)
+    }
+}
+
+@media(max-width:900px) {
+    .gastro-philosophy {
+        grid-template-columns: 1fr;
+        gap: 54px;
+        padding: 90px 7vw
+    }
+
+    .gastro-philosophy-image-wrap,
+    .gastro-philosophy-image-wrap img {
+        min-height: 470px;
+        height: 470px
+    }
+
+    .gastro-dish-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px
+    }
+
+    .gastro-experience-grid {
+        gap: 18px
+    }
+
+    .gastro-card-copy {
+        padding: 23px 21px 28px
+    }
+
+    .gastro-modal {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .gastro-modal-image {
+        min-height: 450px
+    }
+}
+
+@media(max-width:640px) {
+    .gastro-hero {
+        min-height: 690px;
+        padding: 120px 25px 100px
+    }
+
+    .gastro-hero h1 {
+        font-size: clamp(49px, 14vw, 76px)
+    }
+
+    .gastro-hero-content>p {
+        font-size: 13px
+    }
+
+    .gastro-hero-caption {
+        right: 22px;
+        bottom: 22px;
+        max-width: 220px;
+        text-align: right;
+        font-size: 8px
+    }
+
+    .gastro-philosophy {
+        padding: 76px 24px
+    }
+
+    .gastro-philosophy-image-wrap,
+    .gastro-philosophy-image-wrap img {
+        min-height: 390px;
+        height: 390px
+    }
+
+    .gastro-menu {
+        padding: 76px 20px 85px
+    }
+
+    .gastro-filters {
+        gap: 7px;
+        margin-bottom: 28px
+    }
+
+    .gastro-filters button {
+        padding: 10px 13px;
+        font-size: 10px
+    }
+
+    .gastro-dish-grid {
+        grid-template-columns: 1fr;
+        gap: 18px
+    }
+
+    .gastro-dish-photo {
+        height: 270px
+    }
+
+    .gastro-dish-info {
+        padding: 21px
+    }
+
+    .gastro-experiences {
+        padding: 78px 22px 88px
+    }
+
+    .gastro-experience-grid {
+        grid-template-columns: 1fr;
+        gap: 22px
+    }
+
+    .gastro-card-image {
+        height: 280px
+    }
+
+    .gastro-card-copy {
+        min-height: 0;
+        padding: 25px 24px 30px
+    }
+
+    .gastro-closing {
+        min-height: 560px
+    }
+
+    .gastro-closing-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 22px
+    }
+
+    .gastro-modal-backdrop {
+        padding: 12px;
+        align-items: end
+    }
+
+    .gastro-modal {
+        display: block;
+        max-height: 92vh
+    }
+
+    .gastro-modal-image {
+        height: 260px;
+        min-height: 0
+    }
+
+    .gastro-modal-content {
+        padding: 27px 24px 30px
+    }
+
+    .gastro-modal-content h2 {
+        font-size: 38px
+    }
+
+    .gastro-modal-close {
+        top: 12px;
+        right: 12px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .gastronomy-page * {
+        animation: none !important;
+        scroll-behavior: auto !important;
+        transition: none !important
+    }
+}
+
+
+/* ELARA — animação gastronômica */
+.gastro-dish-card {
+    opacity: 0;
+    transform: translateY(34px) scale(.985);
+    transition: opacity .75s ease, transform .75s cubic-bezier(.2, .7, .2, 1), box-shadow .35s;
+    animation: none;
+}
+.gastro-dish-card.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+.gastro-dish-photo { isolation: isolate; }
+.gastro-dish-photo > img {
+    transform: scale(1.015);
+    animation: gastroFoodBreath 8s ease-in-out infinite alternate;
+    will-change: transform;
+}
+.gastro-dish-card:hover .gastro-dish-photo > img {
+    transform: scale(1.09);
+    animation-play-state: paused;
+}
+.gastro-steam {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    bottom: 17%;
+    width: 100px;
+    height: 150px;
+    transform: translateX(-50%);
+    pointer-events: none;
+    opacity: 0;
+}
+.has-steam .gastro-steam { opacity: 1; }
+.gastro-steam i {
+    position: absolute;
+    bottom: 0;
+    display: block;
+    width: 25px;
+    height: 92px;
+    border-radius: 50%;
+    border-left: 4px solid rgba(255, 252, 244, .92);
+    filter: blur(3px);
+    opacity: 0;
+    box-shadow: 0 0 10px rgba(255, 250, 239, .32);
+    animation: gastroSteamRise 2.7s ease-in-out infinite;
+}
+.gastro-steam i:nth-child(1) { left: 23px; animation-delay: 0s; }
+.gastro-steam i:nth-child(2) { left: 45px; height: 96px; animation-delay: .8s; }
+.gastro-steam i:nth-child(3) { left: 67px; height: 70px; animation-delay: 1.6s; }
+.gastro-garnish {
+    position: absolute;
+    z-index: 2;
+    color: rgba(246, 232, 196, .9);
+    text-shadow: 0 2px 12px rgba(31, 28, 20, .35);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+.gastro-garnish { opacity: .78; }
+.gastro-dish-card:hover .gastro-garnish { opacity: 1; }
+.garnish-one {
+    top: 24%; right: 18%; font-size: 22px;
+    animation: gastroGarnishFloat 4.5s ease-in-out infinite;
+}
+.garnish-two {
+    top: 43%; left: 13%; font-size: 17px;
+    animation: gastroGarnishFloat 5.5s .7s ease-in-out infinite;
+}
+.gastro-modal-image { position: relative; overflow: hidden; }
+.gastro-modal-image .gastro-steam { bottom: 13%; }
+
+@keyframes gastroFoodBreath {
+    from { transform: scale(1.015) translate3d(0, 0, 0); }
+    to { transform: scale(1.065) translate3d(0, -5px, 0); }
+}
+@keyframes gastroSteamRise {
+    0% { opacity: 0; transform: translate3d(0, 22px, 0) scaleX(.8) rotate(-8deg); }
+    20% { opacity: .9; }
+    65% { opacity: .62; }
+    100% { opacity: 0; transform: translate3d(18px, -105px, 0) scaleX(1.5) rotate(12deg); }
+}
+@keyframes gastroGarnishFloat {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(0); }
+    50% { transform: translate3d(5px, -11px, 0) rotate(18deg); }
+}
+@media (hover: none) {
+    .gastro-garnish { opacity: .55; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .gastro-dish-card, .gastro-dish-photo > img, .gastro-steam i, .gastro-garnish {
+        animation: none !important;
+        transition: none !important;
+    }
+    .gastro-dish-card { opacity: 1; transform: none; }
+}
+
+
+/* Fallback: avoid invisible menu cards if an observer is blocked by the browser. */
+@media (scripting: none) {
+    .gastro-dish-card { opacity: 1; transform: none; }
+}
+
+
+/* ===== ELARA — Menu editorial premium refresh ===== */
+.gastro-menu {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 8% 18%, rgba(180, 145, 103, .13), transparent 34%),
+        radial-gradient(ellipse at 92% 76%, rgba(98, 102, 75, .10), transparent 31%),
+        linear-gradient(135deg, #f2eadf 0%, #e9dece 48%, #f3ece2 100%);
+}
+
+.gastro-menu::before,
+.gastro-menu::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(157, 126, 91, .15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.gastro-menu::before {
+    top: 95px;
+    left: -250px;
+    box-shadow: 0 0 0 24px rgba(157, 126, 91, .025), 0 0 0 48px rgba(157, 126, 91, .02);
+}
+
+.gastro-menu::after {
+    right: -270px;
+    bottom: 90px;
+    box-shadow: 0 0 0 24px rgba(157, 126, 91, .025), 0 0 0 48px rgba(157, 126, 91, .02);
+}
+
+.gastro-section-heading {
+    position: relative;
+    margin-bottom: 54px;
+}
+
+.gastro-section-heading::after {
+    content: "";
+    display: block;
+    width: 54px;
+    height: 1px;
+    margin: 27px auto 0;
+    background: #a87955;
+}
+
+.gastro-section-heading .gastro-eyebrow-dark {
+    color: #a16e4d;
+    letter-spacing: .32em;
+}
+
+.gastro-section-heading h2 {
+    color: #34352d;
+    text-wrap: balance;
+}
+
+.gastro-section-heading > p {
+    color: #766b5d;
+    max-width: 520px;
+}
+
+.gastro-demo-label {
+    border-color: rgba(161, 110, 77, .48);
+    background: rgba(255, 251, 244, .38);
+    color: #956746;
+    letter-spacing: .24em;
+}
+
+.gastro-filters {
+    position: relative;
+    z-index: 1;
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+.gastro-filters button {
+    min-height: 43px;
+    padding: 12px 23px;
+    border: 1px solid rgba(98, 102, 75, .28);
+    background: rgba(255, 252, 246, .42);
+    color: #66634f;
+    font-size: 10px;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
+}
+
+.gastro-filters button:hover {
+    background: #e2d5c2;
+    border-color: #a77a58;
+    color: #484638;
+    transform: translateY(-3px);
+}
+
+.gastro-filters button.active {
+    background: #62664b;
+    border-color: #62664b;
+    color: #fff9ef;
+    box-shadow: 0 8px 20px rgba(67, 70, 49, .18);
+}
+
+.gastro-dish-grid {
+    position: relative;
+    z-index: 1;
+    gap: 30px;
+    max-width: 1360px;
+}
+
+.gastro-dish-card {
+    position: relative;
+    border: 1px solid rgba(130, 107, 78, .16);
+    border-radius: 3px;
+    background: linear-gradient(160deg, #fffaf2 0%, #f4ecdf 100%);
+    box-shadow: 0 12px 34px rgba(64, 54, 40, .075);
+    text-align: left;
+}
+
+.gastro-dish-card:hover {
+    box-shadow: 0 25px 55px rgba(64, 54, 40, .17);
+    transform: translateY(-8px);
+}
+
+.gastro-dish-photo {
+    height: clamp(245px, 25vw, 340px);
+    background: #cfc1ad;
+}
+
+.gastro-dish-photo::after {
+    content: "";
+    position: absolute;
+    inset: 42% 0 0;
+    z-index: 0;
+    background: linear-gradient(0deg, rgba(25, 27, 22, .28), transparent 75%);
+    pointer-events: none;
+}
+
+.gastro-dish-photo > img {
+    filter: saturate(.94) contrast(1.025);
+}
+
+.gastro-dish-tag {
+    top: 18px;
+    left: 18px;
+    padding: 9px 13px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    background: rgba(250, 245, 235, .94);
+    color: #795b43;
+    font-size: 8px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+}
+
+.gastro-dish-open {
+    right: 17px;
+    bottom: 17px;
+    width: 43px;
+    height: 43px;
+    background: #f8f1e6;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .13);
+}
+
+.gastro-dish-info {
+    position: relative;
+    padding: 25px 26px 24px;
+}
+
+.gastro-dish-subtitle {
+    color: #a17a59;
+    font-size: 9px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.gastro-dish-name {
+    min-height: 2.05em;
+    margin: 11px 0 21px;
+    color: #37372f;
+    font-size: clamp(24px, 2.2vw, 32px);
+    line-height: 1.06;
+}
+
+.gastro-dish-bottom {
+    padding-top: 17px;
+    border-top: 1px solid rgba(130, 107, 78, .22);
+    color: #857966;
+    font-size: 9px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.gastro-dish-bottom strong {
+    color: #62664b;
+    font-size: 19px;
+}
+
+.gastro-demo-note {
+    position: relative;
+    z-index: 1;
+    margin-top: 42px;
+    color: #8a7c69;
+    letter-spacing: .025em;
+}
+
+@media (min-width: 1200px) {
+    .gastro-menu {
+        padding-left: clamp(70px, 8vw, 135px);
+        padding-right: clamp(70px, 8vw, 135px);
+    }
+}
+
+@media (max-width: 640px) {
+    .gastro-menu {
+        background:
+            radial-gradient(ellipse at 0% 12%, rgba(180, 145, 103, .12), transparent 40%),
+            linear-gradient(145deg, #f2eadf, #e9dece 55%, #f3ece2);
+    }
+    .gastro-section-heading { margin-bottom: 36px; }
+    .gastro-filters { margin-bottom: 32px; }
+    .gastro-filters button { padding: 10px 14px; font-size: 9px; }
+    .gastro-dish-grid { gap: 22px; }
+    .gastro-dish-photo { height: 285px; }
+    .gastro-dish-info { padding: 22px 22px 23px; }
+}
